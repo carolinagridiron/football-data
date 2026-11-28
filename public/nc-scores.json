@@ -415,22 +415,22 @@
       "away": {
         "name": "Navy",
         "ncaa_slug": "navy",
-        "score": 14,
+        "score": 21,
         "winner": false
       },
-      "clock": "10:32",
+      "clock": "02:52",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "Charlotte",
         "ncaa_slug": "charlotte",
-        "score": 17,
+        "score": 20,
         "winner": false
       },
       "id": "6604240",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1795885200",
       "start_time_et": "12:00 PM ET",
       "status": "live"
@@ -442,19 +442,19 @@
         "score": 6,
         "winner": false
       },
-      "clock": "14:46",
+      "clock": "14:14",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "North Carolina",
         "ncaa_slug": "north-carolina",
-        "score": 20,
+        "score": 28,
         "winner": false
       },
       "id": "6640405",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1795885200",
       "start_time_et": "12:00 PM ET",
       "status": "live"
@@ -463,22 +463,22 @@
       "away": {
         "name": "Newberry",
         "ncaa_slug": "newberry",
-        "score": 10,
+        "score": 17,
         "winner": false
       },
-      "clock": "03:42",
+      "clock": "13:59",
       "date": "11/28/2026",
       "division": "d2",
-      "final_message": "2ND",
+      "final_message": "3RD",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": 7,
+        "score": 21,
         "winner": false
       },
       "id": "6661124",
       "network": "",
-      "period": "2ND",
+      "period": "3RD",
       "start_time_epoch": "1795888800",
       "start_time_et": "1:00 PM ET",
       "status": "live"
@@ -487,13 +487,13 @@
       "away": {
         "name": "Fla. Atlantic",
         "ncaa_slug": "fla-atlantic",
-        "score": 14,
+        "score": 28,
         "winner": false
       },
-      "clock": "00:46",
+      "clock": "02:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "1ST",
+      "final_message": "2ND",
       "home": {
         "name": "East Carolina",
         "ncaa_slug": "east-carolina",
@@ -502,7 +502,7 @@
       },
       "id": "6604299",
       "network": "",
-      "period": "1ST",
+      "period": "2ND",
       "start_time_epoch": "1795888800",
       "start_time_et": "1:00 PM ET",
       "status": "live"
@@ -556,7 +556,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-28T18:50:44.167652+00:00",
+  "generated_at_utc": "2026-11-28T19:36:46.970499+00:00",
   "requested_weeks": [
     12,
     13,
