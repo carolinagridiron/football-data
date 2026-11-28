@@ -418,7 +418,7 @@
         "score": 21,
         "winner": false
       },
-      "clock": "02:52",
+      "clock": "02:00",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -442,7 +442,7 @@
         "score": 6,
         "winner": false
       },
-      "clock": "14:14",
+      "clock": "11:53",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -466,7 +466,7 @@
         "score": 17,
         "winner": false
       },
-      "clock": "13:59",
+      "clock": "11:30",
       "date": "11/28/2026",
       "division": "d2",
       "final_message": "3RD",
@@ -490,7 +490,7 @@
         "score": 28,
         "winner": false
       },
-      "clock": "02:00",
+      "clock": "01:57",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "2ND",
@@ -556,7 +556,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-28T19:36:46.970499+00:00",
+  "generated_at_utc": "2026-11-28T19:39:12.029907+00:00",
   "requested_weeks": [
     12,
     13,
