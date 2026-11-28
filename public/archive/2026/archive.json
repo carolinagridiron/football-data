@@ -79,10 +79,10 @@
       "status": "PARTIAL"
     },
     "6603677": {
-      "attempts": 30,
-      "last_attempt_utc": "2026-11-28T20:29:26.984275+00:00",
+      "attempts": 31,
+      "last_attempt_utc": "2026-11-28T21:22:17.530364+00:00",
       "last_error": null,
-      "status": "NO_DATA"
+      "status": "PARTIAL"
     },
     "6603693": {
       "attempts": 1,
@@ -325,8 +325,8 @@
       "status": "PARTIAL"
     },
     "6604299": {
-      "attempts": 30,
-      "last_attempt_utc": "2026-11-28T20:29:26.885843+00:00",
+      "attempts": 31,
+      "last_attempt_utc": "2026-11-28T21:22:17.196653+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -2376,6 +2376,28 @@
         "name": "Wake Forest",
         "slug": "wake-forest"
       },
+      "period_scores": [
+        {
+          "away": "0",
+          "home": "0",
+          "period": "1"
+        },
+        {
+          "away": "7",
+          "home": "0",
+          "period": "2"
+        },
+        {
+          "away": "0",
+          "home": "0",
+          "period": "3"
+        },
+        {
+          "away": "0",
+          "home": "0",
+          "period": "4"
+        }
+      ],
       "venue": {
         "city": null,
         "stadium": null,
@@ -4046,8 +4068,8 @@
           "period": "2"
         },
         {
-          "away": "0",
-          "home": "0",
+          "away": "7",
+          "home": "6",
           "period": "3"
         },
         {
@@ -14518,25 +14540,25 @@
       "away": {
         "name": "Duke",
         "ncaa_slug": "duke",
-        "score": null,
+        "score": 6,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "13:35",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "2ND",
       "home": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": null,
+        "score": 0,
         "winner": false
       },
       "id": "6603677",
       "network": "",
-      "period": "",
+      "period": "2ND",
       "start_time_epoch": "1795897800",
       "start_time_et": "3:30 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     "6603693": {
       "away": {
@@ -15502,22 +15524,22 @@
       "away": {
         "name": "Fla. Atlantic",
         "ncaa_slug": "fla-atlantic",
-        "score": 35,
+        "score": 42,
         "winner": false
       },
-      "clock": "10:15",
+      "clock": "04:24",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "East Carolina",
         "ncaa_slug": "east-carolina",
-        "score": 10,
+        "score": 16,
         "winner": false
       },
       "id": "6604299",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1795888800",
       "start_time_et": "1:00 PM ET",
       "status": "live"
@@ -21406,25 +21428,49 @@
       "away": {
         "name": "Newberry",
         "ncaa_slug": "newberry",
-        "score": 31,
+        "score": 41,
         "winner": false
       },
-      "clock": "05:27",
+      "clock": "0:00",
       "date": "11/28/2026",
       "division": "d2",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": 31,
-        "winner": false
+        "score": 44,
+        "winner": true
       },
       "id": "6661124",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL (2OT)",
       "start_time_epoch": "1795888800",
       "start_time_et": "1:00 PM ET",
-      "status": "live"
+      "status": "final"
+    },
+    "6661131": {
+      "away": {
+        "name": "Carson-Newman",
+        "ncaa_slug": "carson-newman",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/05/2026",
+      "division": "d2",
+      "final_message": "",
+      "home": {
+        "name": "UNC Pembroke",
+        "ncaa_slug": "unc-pembroke",
+        "score": null,
+        "winner": false
+      },
+      "id": "6661131",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1796446800",
+      "start_time_et": "TBA",
+      "status": "pre"
     },
     "6673907": {
       "away": {
