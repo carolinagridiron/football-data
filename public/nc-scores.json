@@ -1,5 +1,5 @@
 {
-  "all_games_count": 284,
+  "all_games_count": 285,
   "errors": [],
   "game_count": 23,
   "games": [
@@ -416,12 +416,12 @@
         "name": "Navy",
         "ncaa_slug": "navy",
         "score": 28,
-        "winner": false
+        "winner": true
       },
-      "clock": "00:48",
+      "clock": "0:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "Charlotte",
         "ncaa_slug": "charlotte",
@@ -430,10 +430,10 @@
       },
       "id": "6604240",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1795885200",
       "start_time_et": "12:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
@@ -442,43 +442,43 @@
         "score": 6,
         "winner": false
       },
-      "clock": "04:57",
+      "clock": "0:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "North Carolina",
         "ncaa_slug": "north-carolina",
         "score": 35,
-        "winner": false
+        "winner": true
       },
       "id": "6640405",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1795885200",
       "start_time_et": "12:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Newberry",
         "ncaa_slug": "newberry",
-        "score": 17,
+        "score": 31,
         "winner": false
       },
-      "clock": "04:34",
+      "clock": "05:27",
       "date": "11/28/2026",
       "division": "d2",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": 24,
+        "score": 31,
         "winner": false
       },
       "id": "6661124",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1795888800",
       "start_time_et": "1:00 PM ET",
       "status": "live"
@@ -490,7 +490,7 @@
         "score": 35,
         "winner": false
       },
-      "clock": "10:19",
+      "clock": "10:15",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "3RD",
@@ -556,7 +556,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-28T19:58:47.083094+00:00",
+  "generated_at_utc": "2026-11-28T20:29:24.495406+00:00",
   "requested_weeks": [
     12,
     13,
