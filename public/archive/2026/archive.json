@@ -79,8 +79,8 @@
       "status": "PARTIAL"
     },
     "6603677": {
-      "attempts": 27,
-      "last_attempt_utc": "2026-11-28T19:36:50.474804+00:00",
+      "attempts": 28,
+      "last_attempt_utc": "2026-11-28T19:39:14.917721+00:00",
       "last_error": null,
       "status": "NO_DATA"
     },
@@ -265,8 +265,8 @@
       "status": "PARTIAL"
     },
     "6604240": {
-      "attempts": 27,
-      "last_attempt_utc": "2026-11-28T19:36:48.649838+00:00",
+      "attempts": 28,
+      "last_attempt_utc": "2026-11-28T19:39:13.585785+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -325,8 +325,8 @@
       "status": "PARTIAL"
     },
     "6604299": {
-      "attempts": 27,
-      "last_attempt_utc": "2026-11-28T19:36:50.078037+00:00",
+      "attempts": 28,
+      "last_attempt_utc": "2026-11-28T19:39:14.582781+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -1729,8 +1729,8 @@
       "status": "PARTIAL"
     },
     "6640405": {
-      "attempts": 27,
-      "last_attempt_utc": "2026-11-28T19:36:49.046424+00:00",
+      "attempts": 28,
+      "last_attempt_utc": "2026-11-28T19:39:13.918779+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -1801,8 +1801,8 @@
       "status": "COMPLETE"
     },
     "6661124": {
-      "attempts": 27,
-      "last_attempt_utc": "2026-11-28T19:36:49.688009+00:00",
+      "attempts": 28,
+      "last_attempt_utc": "2026-11-28T19:39:14.249802+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -15265,7 +15265,7 @@
         "score": 21,
         "winner": false
       },
-      "clock": "02:52",
+      "clock": "02:00",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -15505,7 +15505,7 @@
         "score": 28,
         "winner": false
       },
-      "clock": "02:00",
+      "clock": "01:57",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "2ND",
@@ -21121,7 +21121,7 @@
         "score": 6,
         "winner": false
       },
-      "clock": "14:14",
+      "clock": "11:53",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -21409,7 +21409,7 @@
         "score": 17,
         "winner": false
       },
-      "clock": "13:59",
+      "clock": "11:30",
       "date": "11/28/2026",
       "division": "d2",
       "final_message": "3RD",
