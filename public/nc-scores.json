@@ -1,5 +1,5 @@
 {
-  "all_games_count": 283,
+  "all_games_count": 284,
   "errors": [],
   "game_count": 23,
   "games": [
@@ -415,17 +415,17 @@
       "away": {
         "name": "Navy",
         "ncaa_slug": "navy",
-        "score": 21,
+        "score": 28,
         "winner": false
       },
-      "clock": "02:00",
+      "clock": "00:48",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
       "home": {
         "name": "Charlotte",
         "ncaa_slug": "charlotte",
-        "score": 20,
+        "score": 26,
         "winner": false
       },
       "id": "6604240",
@@ -442,14 +442,14 @@
         "score": 6,
         "winner": false
       },
-      "clock": "11:53",
+      "clock": "04:57",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
       "home": {
         "name": "North Carolina",
         "ncaa_slug": "north-carolina",
-        "score": 28,
+        "score": 35,
         "winner": false
       },
       "id": "6640405",
@@ -466,14 +466,14 @@
         "score": 17,
         "winner": false
       },
-      "clock": "11:30",
+      "clock": "04:34",
       "date": "11/28/2026",
       "division": "d2",
       "final_message": "3RD",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": 21,
+        "score": 24,
         "winner": false
       },
       "id": "6661124",
@@ -487,22 +487,22 @@
       "away": {
         "name": "Fla. Atlantic",
         "ncaa_slug": "fla-atlantic",
-        "score": 28,
+        "score": 35,
         "winner": false
       },
-      "clock": "01:57",
+      "clock": "10:19",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "3RD",
       "home": {
         "name": "East Carolina",
         "ncaa_slug": "east-carolina",
-        "score": 7,
+        "score": 10,
         "winner": false
       },
       "id": "6604299",
       "network": "",
-      "period": "2ND",
+      "period": "3RD",
       "start_time_epoch": "1795888800",
       "start_time_et": "1:00 PM ET",
       "status": "live"
@@ -556,7 +556,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-28T19:39:12.029907+00:00",
+  "generated_at_utc": "2026-11-28T19:58:47.083094+00:00",
   "requested_weeks": [
     12,
     13,
