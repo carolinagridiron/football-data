@@ -79,8 +79,8 @@
       "status": "PARTIAL"
     },
     "6603677": {
-      "attempts": 33,
-      "last_attempt_utc": "2026-11-28T22:54:16.614704+00:00",
+      "attempts": 34,
+      "last_attempt_utc": "2026-11-28T23:28:17.199308+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -14543,10 +14543,10 @@
         "score": 7,
         "winner": false
       },
-      "clock": "07:14",
+      "clock": "08:18",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
@@ -14555,7 +14555,7 @@
       },
       "id": "6603677",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1795897800",
       "start_time_et": "3:30 PM ET",
       "status": "live"
