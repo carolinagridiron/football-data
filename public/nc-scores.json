@@ -1,5 +1,5 @@
 {
-  "all_games_count": 288,
+  "all_games_count": 290,
   "errors": [],
   "game_count": 24,
   "games": [
@@ -488,12 +488,12 @@
         "name": "Fla. Atlantic",
         "ncaa_slug": "fla-atlantic",
         "score": 42,
-        "winner": false
+        "winner": true
       },
-      "clock": "04:24",
+      "clock": "0:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "East Carolina",
         "ncaa_slug": "east-carolina",
@@ -502,31 +502,31 @@
       },
       "id": "6604299",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1795888800",
       "start_time_et": "1:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Duke",
         "ncaa_slug": "duke",
-        "score": 6,
+        "score": 7,
         "winner": false
       },
-      "clock": "13:35",
+      "clock": "0:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "HALF",
       "home": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": 0,
+        "score": 10,
         "winner": false
       },
       "id": "6603677",
       "network": "",
-      "period": "2ND",
+      "period": "HALF",
       "start_time_epoch": "1795897800",
       "start_time_et": "3:30 PM ET",
       "status": "live"
@@ -580,7 +580,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-28T21:22:15.601805+00:00",
+  "generated_at_utc": "2026-11-28T22:07:53.229097+00:00",
   "requested_weeks": [
     12,
     13,
