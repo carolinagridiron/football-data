@@ -1,5 +1,5 @@
 {
-  "all_games_count": 290,
+  "all_games_count": 298,
   "errors": [],
   "game_count": 24,
   "games": [
@@ -514,19 +514,19 @@
         "score": 7,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "07:14",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "HALF",
+      "final_message": "3RD",
       "home": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": 10,
+        "score": 24,
         "winner": false
       },
       "id": "6603677",
       "network": "",
-      "period": "HALF",
+      "period": "3RD",
       "start_time_epoch": "1795897800",
       "start_time_et": "3:30 PM ET",
       "status": "live"
@@ -580,7 +580,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-28T22:07:53.229097+00:00",
+  "generated_at_utc": "2026-11-28T22:54:14.748430+00:00",
   "requested_weeks": [
     12,
     13,
