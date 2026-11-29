@@ -4996,7 +4996,7 @@
         "score": 27,
         "winner": false
       },
-      "clock": "00:22",
+      "clock": "00:16",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -5020,7 +5020,7 @@
         "score": 24,
         "winner": false
       },
-      "clock": "07:49",
+      "clock": "06:59",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -5044,7 +5044,7 @@
         "score": 31,
         "winner": false
       },
-      "clock": "07:45",
+      "clock": "07:33",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -5068,7 +5068,7 @@
         "score": 10,
         "winner": false
       },
-      "clock": "15:00",
+      "clock": "11:58",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "3RD",
@@ -5182,7 +5182,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-29T06:00:07.571573+00:00",
+  "generated_at_utc": "2026-11-29T06:02:04.387265+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
