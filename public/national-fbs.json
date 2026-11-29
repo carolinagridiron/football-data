@@ -4948,34 +4948,34 @@
         "score": 14,
         "winner": false
       },
-      "clock": "10:05",
+      "clock": "0:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "UNLV",
         "ncaa_slug": "unlv",
         "score": 34,
-        "winner": false
+        "winner": true
       },
       "id": "6640496",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1795917600",
       "start_time_et": "9:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Arizona St.",
         "ncaa_slug": "arizona-st",
-        "score": 14,
+        "score": 21,
         "winner": false
       },
-      "clock": "04:16",
+      "clock": "02:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "Arizona",
         "ncaa_slug": "arizona",
@@ -4984,7 +4984,7 @@
       },
       "id": "6640763",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1795917600",
       "start_time_et": "9:00 PM ET",
       "status": "live"
@@ -4993,22 +4993,22 @@
       "away": {
         "name": "Baylor",
         "ncaa_slug": "baylor",
-        "score": 13,
+        "score": 19,
         "winner": false
       },
-      "clock": "05:03",
+      "clock": "01:56",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "Houston",
         "ncaa_slug": "houston",
-        "score": 17,
+        "score": 20,
         "winner": false
       },
       "id": "6604045",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1795919400",
       "start_time_et": "9:30 PM ET",
       "status": "live"
@@ -5017,22 +5017,22 @@
       "away": {
         "name": "Texas St.",
         "ncaa_slug": "texas-st",
-        "score": 10,
+        "score": 17,
         "winner": false
       },
-      "clock": "01:38",
+      "clock": "14:10",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "Utah St.",
         "ncaa_slug": "utah-st",
-        "score": 13,
+        "score": 34,
         "winner": false
       },
       "id": "6679552",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1795919400",
       "start_time_et": "9:30 PM ET",
       "status": "live"
@@ -5041,13 +5041,13 @@
       "away": {
         "name": "Oregon St.",
         "ncaa_slug": "oregon-st",
-        "score": 21,
+        "score": 24,
         "winner": false
       },
-      "clock": "20:00",
+      "clock": "00:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "Fresno St.",
         "ncaa_slug": "fresno-st",
@@ -5056,7 +5056,7 @@
       },
       "id": "6679543",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1795921200",
       "start_time_et": "10:00 PM ET",
       "status": "live"
@@ -5065,17 +5065,17 @@
       "away": {
         "name": "Sacramento St.",
         "ncaa_slug": "sacramento-st",
-        "score": 7,
+        "score": 10,
         "winner": false
       },
-      "clock": "14:13",
+      "clock": "04:51",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "2ND",
       "home": {
         "name": "Hawaii",
         "ncaa_slug": "hawaii",
-        "score": 6,
+        "score": 10,
         "winner": false
       },
       "id": "6603980",
@@ -5182,7 +5182,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-29T04:45:31.938797+00:00",
+  "generated_at_utc": "2026-11-29T05:39:51.300110+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
