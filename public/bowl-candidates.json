@@ -1,6 +1,6 @@
 {
   "classification": "DATE_WINDOW_CANDIDATES_NOT_VERIFIED_BOWLS",
-  "game_count": 3,
+  "game_count": 4,
   "games": [
     {
       "away": {
@@ -24,6 +24,30 @@
       "period": "",
       "start_time_epoch": "1796425200",
       "start_time_et": "6:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Louisiana Tech",
+        "ncaa_slug": "louisiana-tech",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/04/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Ga. Southern",
+        "ncaa_slug": "ga-southern",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679610",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1796428800",
+      "start_time_et": "7:00 PM ET",
       "status": "pre"
     },
     {
@@ -75,7 +99,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-29T03:38:32.340866+00:00",
+  "generated_at_utc": "2026-11-29T04:45:31.938797+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
