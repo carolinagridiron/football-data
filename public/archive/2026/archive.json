@@ -14543,22 +14543,22 @@
         "score": 7,
         "winner": false
       },
-      "clock": "08:18",
+      "clock": "0:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": 24,
-        "winner": false
+        "score": 31,
+        "winner": true
       },
       "id": "6603677",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1795897800",
       "start_time_et": "3:30 PM ET",
-      "status": "live"
+      "status": "final"
     },
     "6603693": {
       "away": {
