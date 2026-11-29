@@ -4753,17 +4753,17 @@
       "away": {
         "name": "Boise St.",
         "ncaa_slug": "boise-st",
-        "score": 34,
+        "score": 49,
         "winner": false
       },
-      "clock": "13:34",
+      "clock": "00:00",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
       "home": {
         "name": "Colorado St.",
         "ncaa_slug": "colorado-st",
-        "score": 21,
+        "score": 28,
         "winner": false
       },
       "id": "6679542",
@@ -4777,22 +4777,22 @@
       "away": {
         "name": "Kansas",
         "ncaa_slug": "kansas",
-        "score": 24,
+        "score": 34,
         "winner": false
       },
-      "clock": "11:05",
+      "clock": "07:40",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "Oklahoma St.",
         "ncaa_slug": "oklahoma-st",
-        "score": 27,
+        "score": 34,
         "winner": false
       },
       "id": "6603843",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1795907700",
       "start_time_et": "6:15 PM ET",
       "status": "live"
@@ -4801,22 +4801,22 @@
       "away": {
         "name": "San Diego St.",
         "ncaa_slug": "san-diego-st",
-        "score": 7,
+        "score": 14,
         "winner": false
       },
-      "clock": "11:32",
+      "clock": "06:32",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "Washington St.",
         "ncaa_slug": "washington-st",
-        "score": 16,
+        "score": 17,
         "winner": false
       },
       "id": "6679544",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1795908600",
       "start_time_et": "6:30 PM ET",
       "status": "live"
@@ -4828,19 +4828,19 @@
         "score": 0,
         "winner": false
       },
-      "clock": "00:04",
+      "clock": "15:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "4TH",
       "home": {
         "name": "Indiana",
         "ncaa_slug": "indiana",
-        "score": 13,
+        "score": 27,
         "winner": false
       },
       "id": "6603955",
       "network": "",
-      "period": "2ND",
+      "period": "4TH",
       "start_time_epoch": "1795910400",
       "start_time_et": "7:00 PM ET",
       "status": "live"
@@ -4849,22 +4849,22 @@
       "away": {
         "name": "Tennessee",
         "ncaa_slug": "tennessee",
-        "score": 20,
+        "score": 23,
         "winner": false
       },
-      "clock": "19:59",
+      "clock": "00:56",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "3RD",
       "home": {
         "name": "Vanderbilt",
         "ncaa_slug": "vanderbilt",
-        "score": 0,
+        "score": 3,
         "winner": false
       },
       "id": "6604032",
       "network": "",
-      "period": "2ND",
+      "period": "3RD",
       "start_time_epoch": "1795910400",
       "start_time_et": "7:00 PM ET",
       "status": "live"
@@ -4876,19 +4876,19 @@
         "score": 7,
         "winner": false
       },
-      "clock": "02:39",
+      "clock": "12:51",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "3RD",
       "home": {
         "name": "California",
         "ncaa_slug": "california",
-        "score": 6,
+        "score": 20,
         "winner": false
       },
       "id": "6640736",
       "network": "",
-      "period": "2ND",
+      "period": "3RD",
       "start_time_epoch": "1795912200",
       "start_time_et": "7:30 PM ET",
       "status": "live"
@@ -4897,17 +4897,17 @@
       "away": {
         "name": "Auburn",
         "ncaa_slug": "auburn",
-        "score": 14,
+        "score": 21,
         "winner": false
       },
-      "clock": "11:19",
+      "clock": "20:00",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "2ND",
       "home": {
         "name": "Alabama",
         "ncaa_slug": "alabama",
-        "score": 3,
+        "score": 20,
         "winner": false
       },
       "id": "6640744",
@@ -4921,22 +4921,22 @@
       "away": {
         "name": "Washington",
         "ncaa_slug": "washington",
-        "score": 10,
+        "score": 13,
         "winner": false
       },
-      "clock": "11:46",
+      "clock": "20:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "3RD",
       "home": {
         "name": "Oregon",
         "ncaa_slug": "oregon",
-        "score": 3,
+        "score": 6,
         "winner": false
       },
       "id": "6640755",
       "network": "",
-      "period": "2ND",
+      "period": "3RD",
       "start_time_epoch": "1795912200",
       "start_time_et": "7:30 PM ET",
       "status": "live"
@@ -4945,73 +4945,73 @@
       "away": {
         "name": "Nevada",
         "ncaa_slug": "nevada",
-        "score": null,
+        "score": 0,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "00:22",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "1ST",
       "home": {
         "name": "UNLV",
         "ncaa_slug": "unlv",
-        "score": null,
+        "score": 3,
         "winner": false
       },
       "id": "6640496",
       "network": "",
-      "period": "",
+      "period": "1ST",
       "start_time_epoch": "1795917600",
       "start_time_et": "9:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
         "name": "Arizona St.",
         "ncaa_slug": "arizona-st",
-        "score": null,
+        "score": 7,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "07:42",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "1ST",
       "home": {
         "name": "Arizona",
         "ncaa_slug": "arizona",
-        "score": null,
+        "score": 7,
         "winner": false
       },
       "id": "6640763",
       "network": "",
-      "period": "",
+      "period": "1ST",
       "start_time_epoch": "1795917600",
       "start_time_et": "9:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
         "name": "Baylor",
         "ncaa_slug": "baylor",
-        "score": null,
+        "score": 0,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "14:26",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "1ST",
       "home": {
         "name": "Houston",
         "ncaa_slug": "houston",
-        "score": null,
+        "score": 0,
         "winner": false
       },
       "id": "6604045",
       "network": "",
-      "period": "",
+      "period": "1ST",
       "start_time_epoch": "1795919400",
       "start_time_et": "9:30 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -5158,7 +5158,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-29T01:42:33.614738+00:00",
+  "generated_at_utc": "2026-11-29T02:37:35.739358+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
