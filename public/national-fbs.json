@@ -5068,22 +5068,22 @@
         "score": 13,
         "winner": false
       },
-      "clock": "00:08",
+      "clock": "0:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "Hawaii",
         "ncaa_slug": "hawaii",
-        "score": 13,
-        "winner": false
+        "score": 16,
+        "winner": true
       },
       "id": "6603980",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1795924800",
       "start_time_et": "11:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
@@ -5182,7 +5182,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-29T07:15:31.627921+00:00",
+  "generated_at_utc": "2026-11-29T15:50:29.310395+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
