@@ -5068,7 +5068,7 @@
         "score": 13,
         "winner": false
       },
-      "clock": "00:13",
+      "clock": "00:08",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -5182,7 +5182,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-29T07:13:45.489525+00:00",
+  "generated_at_utc": "2026-11-29T07:15:31.627921+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
