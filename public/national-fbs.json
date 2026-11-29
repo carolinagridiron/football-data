@@ -4972,38 +4972,38 @@
         "score": 21,
         "winner": false
       },
-      "clock": "02:00",
+      "clock": "0:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "Arizona",
         "ncaa_slug": "arizona",
         "score": 42,
-        "winner": false
+        "winner": true
       },
       "id": "6640763",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1795917600",
       "start_time_et": "9:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Baylor",
         "ncaa_slug": "baylor",
-        "score": 19,
+        "score": 27,
         "winner": false
       },
-      "clock": "01:56",
+      "clock": "00:22",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
       "home": {
         "name": "Houston",
         "ncaa_slug": "houston",
-        "score": 20,
+        "score": 27,
         "winner": false
       },
       "id": "6604045",
@@ -5017,17 +5017,17 @@
       "away": {
         "name": "Texas St.",
         "ncaa_slug": "texas-st",
-        "score": 17,
+        "score": 24,
         "winner": false
       },
-      "clock": "14:10",
+      "clock": "07:49",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
       "home": {
         "name": "Utah St.",
         "ncaa_slug": "utah-st",
-        "score": 34,
+        "score": 37,
         "winner": false
       },
       "id": "6679552",
@@ -5041,17 +5041,17 @@
       "away": {
         "name": "Oregon St.",
         "ncaa_slug": "oregon-st",
-        "score": 24,
+        "score": 31,
         "winner": false
       },
-      "clock": "00:00",
+      "clock": "07:45",
       "date": "11/28/2026",
       "division": "fbs",
       "final_message": "4TH",
       "home": {
         "name": "Fresno St.",
         "ncaa_slug": "fresno-st",
-        "score": 7,
+        "score": 10,
         "winner": false
       },
       "id": "6679543",
@@ -5068,10 +5068,10 @@
         "score": 10,
         "winner": false
       },
-      "clock": "04:51",
+      "clock": "15:00",
       "date": "11/28/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "3RD",
       "home": {
         "name": "Hawaii",
         "ncaa_slug": "hawaii",
@@ -5080,7 +5080,7 @@
       },
       "id": "6603980",
       "network": "",
-      "period": "2ND",
+      "period": "3RD",
       "start_time_epoch": "1795924800",
       "start_time_et": "11:00 PM ET",
       "status": "live"
@@ -5182,7 +5182,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-29T05:39:51.300110+00:00",
+  "generated_at_utc": "2026-11-29T06:00:07.571573+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
