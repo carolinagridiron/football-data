@@ -1,6 +1,6 @@
 {
   "classification": "DATE_WINDOW_CANDIDATES_NOT_VERIFIED_BOWLS",
-  "game_count": 4,
+  "game_count": 10,
   "games": [
     {
       "away": {
@@ -76,6 +76,54 @@
     },
     {
       "away": {
+        "name": "Texas Tech",
+        "ncaa_slug": "texas-tech",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/04/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Utah",
+        "ncaa_slug": "utah",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679615",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1796432400",
+      "start_time_et": "8:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "North Dakota St.",
+        "ncaa_slug": "north-dakota-st",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/04/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "New Mexico",
+        "ncaa_slug": "new-mexico",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679616",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1796436000",
+      "start_time_et": "9:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
         "score": null,
@@ -97,9 +145,105 @@
       "start_time_epoch": "1796490000",
       "start_time_et": "12:00 PM ET",
       "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Toledo",
+        "ncaa_slug": "toledo",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/05/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Buffalo",
+        "ncaa_slug": "buffalo",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679617",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1796490000",
+      "start_time_et": "12:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Texas",
+        "ncaa_slug": "texas",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/05/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Georgia",
+        "ncaa_slug": "georgia",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679618",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1796504400",
+      "start_time_et": "4:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Indiana",
+        "ncaa_slug": "indiana",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/05/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "UCLA",
+        "ncaa_slug": "ucla",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679619",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1796518800",
+      "start_time_et": "8:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "North Texas",
+        "ncaa_slug": "north-texas",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/05/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "UTSA",
+        "ncaa_slug": "utsa",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679620",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1796518800",
+      "start_time_et": "8:00 PM ET",
+      "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-11-30T08:17:40.290523+00:00",
+  "generated_at_utc": "2026-11-30T16:10:47.946635+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
