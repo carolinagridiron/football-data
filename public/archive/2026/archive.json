@@ -1806,6 +1806,12 @@
       "last_error": null,
       "status": "PARTIAL"
     },
+    "6661131": {
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-02T06:05:11.975765+00:00",
+      "last_error": null,
+      "status": "NO_DATA"
+    },
     "6673907": {
       "attempts": 1,
       "last_attempt_utc": "2026-11-26T21:53:32.275836+00:00",
@@ -1837,8 +1843,8 @@
       "status": "PARTIAL"
     },
     "6679555": {
-      "attempts": 1,
-      "last_attempt_utc": null,
+      "attempts": 2,
+      "last_attempt_utc": "2026-12-02T06:05:11.434073+00:00",
       "last_error": null,
       "status": "NO_DATA"
     }
@@ -13998,6 +14004,24 @@
           "period": "4"
         }
       ],
+      "venue": {
+        "city": null,
+        "stadium": null,
+        "state": null
+      }
+    },
+    "6661131": {
+      "id": "6661131",
+      "ncaa_away": {
+        "id": "868",
+        "name": "Carson-Newman",
+        "slug": "carson-newman"
+      },
+      "ncaa_home": {
+        "id": "235",
+        "name": "UNC Pembroke",
+        "slug": "unc-pembroke"
+      },
       "venue": {
         "city": null,
         "stadium": null,
