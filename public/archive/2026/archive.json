@@ -1807,8 +1807,8 @@
       "status": "PARTIAL"
     },
     "6661131": {
-      "attempts": 1,
-      "last_attempt_utc": "2026-12-02T06:05:11.975765+00:00",
+      "attempts": 2,
+      "last_attempt_utc": "2026-12-02T07:16:21.705418+00:00",
       "last_error": null,
       "status": "NO_DATA"
     },
@@ -1843,8 +1843,8 @@
       "status": "PARTIAL"
     },
     "6679555": {
-      "attempts": 2,
-      "last_attempt_utc": "2026-12-02T06:05:11.434073+00:00",
+      "attempts": 3,
+      "last_attempt_utc": "2026-12-02T07:16:21.344385+00:00",
       "last_error": null,
       "status": "NO_DATA"
     }
