@@ -5279,8 +5279,8 @@
     },
     {
       "away": {
-        "name": "Indiana",
-        "ncaa_slug": "indiana",
+        "name": "UCLA",
+        "ncaa_slug": "ucla",
         "score": null,
         "winner": false
       },
@@ -5289,8 +5289,8 @@
       "division": "fbs",
       "final_message": "",
       "home": {
-        "name": "UCLA",
-        "ncaa_slug": "ucla",
+        "name": "Indiana",
+        "ncaa_slug": "indiana",
         "score": null,
         "winner": false
       },
@@ -5326,7 +5326,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-02T01:52:36.369365+00:00",
+  "generated_at_utc": "2026-12-02T04:00:13.194765+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
