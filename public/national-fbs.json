@@ -5089,25 +5089,25 @@
       "away": {
         "name": "Jacksonville St.",
         "ncaa_slug": "jacksonville-st",
-        "score": null,
+        "score": 0,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "08:49",
       "date": "12/04/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "1ST",
       "home": {
         "name": "Liberty",
         "ncaa_slug": "liberty",
-        "score": null,
+        "score": 0,
         "winner": false
       },
       "id": "6679554",
       "network": "",
-      "period": "",
+      "period": "1ST",
       "start_time_epoch": "1796425200",
       "start_time_et": "6:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -5326,7 +5326,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-04T22:26:23.497280+00:00",
+  "generated_at_utc": "2026-12-04T23:21:15.265063+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
