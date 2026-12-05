@@ -5212,14 +5212,14 @@
         "score": 24,
         "winner": false
       },
-      "clock": "08:44",
+      "clock": "03:12",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "3RD",
       "home": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
-        "score": 24,
+        "score": 31,
         "winner": false
       },
       "id": "6679555",
@@ -5236,7 +5236,7 @@
         "score": 7,
         "winner": false
       },
-      "clock": "11:55",
+      "clock": "06:09",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "3RD",
@@ -5350,7 +5350,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-05T19:12:05.855776+00:00",
+  "generated_at_utc": "2026-12-05T19:25:10.232784+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
