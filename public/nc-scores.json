@@ -151,17 +151,17 @@
       "away": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": 10,
+        "score": 17,
         "winner": false
       },
-      "clock": "10:48",
+      "clock": "02:00",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "2ND",
       "home": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
-        "score": 7,
+        "score": 21,
         "winner": false
       },
       "id": "6679555",
@@ -178,14 +178,14 @@
         "score": 0,
         "winner": false
       },
-      "clock": "14:55",
+      "clock": "02:42",
       "date": "12/05/2026",
       "division": "d2",
       "final_message": "1ST",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": 0,
+        "score": 14,
         "winner": false
       },
       "id": "6661131",
@@ -196,7 +196,7 @@
       "status": "live"
     }
   ],
-  "generated_at_utc": "2026-12-05T18:04:19.917662+00:00",
+  "generated_at_utc": "2026-12-05T18:26:56.061190+00:00",
   "requested_weeks": [
     13,
     14,
