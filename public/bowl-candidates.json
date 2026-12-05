@@ -33,22 +33,22 @@
         "score": 17,
         "winner": false
       },
-      "clock": "03:55",
+      "clock": "0:00",
       "date": "12/04/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "FINAL",
       "home": {
         "name": "Ga. Southern",
         "ncaa_slug": "ga-southern",
-        "score": 31,
-        "winner": false
+        "score": 41,
+        "winner": true
       },
       "id": "6679610",
       "network": "",
-      "period": "3RD",
+      "period": "FINAL",
       "start_time_epoch": "1796428800",
       "start_time_et": "7:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
@@ -57,10 +57,10 @@
         "score": 3,
         "winner": false
       },
-      "clock": "19:59",
+      "clock": "11:13",
       "date": "12/04/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "4TH",
       "home": {
         "name": "Boise St.",
         "ncaa_slug": "boise-st",
@@ -69,7 +69,7 @@
       },
       "id": "6679553",
       "network": "",
-      "period": "2ND",
+      "period": "4TH",
       "start_time_epoch": "1796432400",
       "start_time_et": "8:00 PM ET",
       "status": "live"
@@ -78,13 +78,13 @@
       "away": {
         "name": "Texas Tech",
         "ncaa_slug": "texas-tech",
-        "score": 17,
+        "score": 26,
         "winner": false
       },
-      "clock": "01:59",
+      "clock": "05:57",
       "date": "12/04/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "3RD",
       "home": {
         "name": "Utah",
         "ncaa_slug": "utah",
@@ -93,7 +93,7 @@
       },
       "id": "6679615",
       "network": "",
-      "period": "2ND",
+      "period": "3RD",
       "start_time_epoch": "1796432400",
       "start_time_et": "8:00 PM ET",
       "status": "live"
@@ -102,22 +102,22 @@
       "away": {
         "name": "North Dakota St.",
         "ncaa_slug": "north-dakota-st",
-        "score": 0,
+        "score": 3,
         "winner": false
       },
-      "clock": "04:58",
+      "clock": "05:50",
       "date": "12/04/2026",
       "division": "fbs",
-      "final_message": "1ST",
+      "final_message": "2ND",
       "home": {
         "name": "New Mexico",
         "ncaa_slug": "new-mexico",
-        "score": 0,
+        "score": 2,
         "winner": false
       },
       "id": "6679616",
       "network": "",
-      "period": "1ST",
+      "period": "2ND",
       "start_time_epoch": "1796436000",
       "start_time_et": "9:00 PM ET",
       "status": "live"
@@ -243,7 +243,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-05T02:45:05.069758+00:00",
+  "generated_at_utc": "2026-12-05T03:42:37.315137+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
