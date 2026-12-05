@@ -150,10 +150,10 @@
       "away": {
         "name": "Toledo",
         "ncaa_slug": "toledo",
-        "score": 16,
+        "score": 17,
         "winner": false
       },
-      "clock": "02:51",
+      "clock": "01:56",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -267,7 +267,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-05T20:28:38.776434+00:00",
+  "generated_at_utc": "2026-12-05T20:34:59.455053+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
