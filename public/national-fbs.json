@@ -5209,13 +5209,13 @@
       "away": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": 17,
+        "score": 24,
         "winner": false
       },
-      "clock": "20:00",
+      "clock": "08:44",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "3RD",
       "home": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
@@ -5224,7 +5224,7 @@
       },
       "id": "6679555",
       "network": "",
-      "period": "2ND",
+      "period": "3RD",
       "start_time_epoch": "1796490000",
       "start_time_et": "12:00 PM ET",
       "status": "live"
@@ -5236,10 +5236,10 @@
         "score": 7,
         "winner": false
       },
-      "clock": "14:11",
+      "clock": "11:55",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "3RD",
       "home": {
         "name": "Buffalo",
         "ncaa_slug": "buffalo",
@@ -5248,7 +5248,7 @@
       },
       "id": "6679617",
       "network": "",
-      "period": "2ND",
+      "period": "3RD",
       "start_time_epoch": "1796490000",
       "start_time_et": "12:00 PM ET",
       "status": "live"
@@ -5350,7 +5350,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-05T18:57:10.989663+00:00",
+  "generated_at_utc": "2026-12-05T19:12:05.855776+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
