@@ -1,5 +1,5 @@
 {
-  "game_count": 216,
+  "game_count": 217,
   "games": [
     {
       "_season": 2026,
@@ -5164,43 +5164,43 @@
         "score": 33,
         "winner": false
       },
-      "clock": "02:24",
+      "clock": "0:00",
       "date": "12/04/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "Utah",
         "ncaa_slug": "utah",
-        "score": 28,
-        "winner": false
+        "score": 34,
+        "winner": true
       },
       "id": "6679615",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1796432400",
       "start_time_et": "8:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "North Dakota St.",
         "ncaa_slug": "north-dakota-st",
-        "score": 13,
+        "score": 20,
         "winner": false
       },
-      "clock": "14:18",
+      "clock": "10:48",
       "date": "12/04/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "New Mexico",
         "ncaa_slug": "new-mexico",
-        "score": 13,
+        "score": 27,
         "winner": false
       },
       "id": "6679616",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1796436000",
       "start_time_et": "9:00 PM ET",
       "status": "live"
@@ -5324,9 +5324,33 @@
       "start_time_epoch": "1796518800",
       "start_time_et": "8:00 PM ET",
       "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Navy",
+        "ncaa_slug": "navy",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/12/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Army West Point",
+        "ncaa_slug": "army",
+        "score": null,
+        "winner": false
+      },
+      "id": "6603858",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1797105600",
+      "start_time_et": "3:00 PM ET",
+      "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-05T04:38:38.785903+00:00",
+  "generated_at_utc": "2026-12-05T05:36:21.038837+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
