@@ -127,12 +127,12 @@
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
         "score": 34,
-        "winner": false
+        "winner": true
       },
-      "clock": "00:00",
+      "clock": "0:00",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
@@ -141,10 +141,10 @@
       },
       "id": "6679555",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1796490000",
       "start_time_et": "12:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
@@ -153,7 +153,7 @@
         "score": 17,
         "winner": false
       },
-      "clock": "01:56",
+      "clock": "01:42",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -267,7 +267,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-05T20:34:59.455053+00:00",
+  "generated_at_utc": "2026-12-05T20:47:14.941698+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
