@@ -1807,8 +1807,8 @@
       "status": "PARTIAL"
     },
     "6661131": {
-      "attempts": 39,
-      "last_attempt_utc": "2026-12-05T16:29:13.915853+00:00",
+      "attempts": 40,
+      "last_attempt_utc": "2026-12-05T17:20:13.018023+00:00",
       "last_error": null,
       "status": "NO_DATA"
     },
@@ -1843,10 +1843,10 @@
       "status": "PARTIAL"
     },
     "6679555": {
-      "attempts": 40,
-      "last_attempt_utc": "2026-12-05T16:29:13.346509+00:00",
+      "attempts": 41,
+      "last_attempt_utc": "2026-12-05T17:20:12.580375+00:00",
       "last_error": null,
-      "status": "NO_DATA"
+      "status": "PARTIAL"
     }
   },
   "details": {
@@ -14240,6 +14240,28 @@
         "name": "Miami (FL)",
         "slug": "miami-fl"
       },
+      "period_scores": [
+        {
+          "away": "7",
+          "home": "0",
+          "period": "1"
+        },
+        {
+          "away": "0",
+          "home": "0",
+          "period": "2"
+        },
+        {
+          "away": "0",
+          "home": "0",
+          "period": "3"
+        },
+        {
+          "away": "0",
+          "home": "0",
+          "period": "4"
+        }
+      ],
       "venue": {
         "city": null,
         "stadium": null,
@@ -21620,25 +21642,25 @@
       "away": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": null,
+        "score": 7,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "10:34",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "1ST",
       "home": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
-        "score": null,
+        "score": 0,
         "winner": false
       },
       "id": "6679555",
       "network": "",
-      "period": "",
+      "period": "1ST",
       "start_time_epoch": "1796490000",
       "start_time_et": "12:00 PM ET",
-      "status": "pre"
+      "status": "live"
     }
   },
   "schema_version": 1,
