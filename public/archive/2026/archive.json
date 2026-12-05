@@ -1807,8 +1807,8 @@
       "status": "PARTIAL"
     },
     "6661131": {
-      "attempts": 47,
-      "last_attempt_utc": "2026-12-05T19:42:20.756526+00:00",
+      "attempts": 48,
+      "last_attempt_utc": "2026-12-05T19:55:09.475257+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -1843,8 +1843,8 @@
       "status": "PARTIAL"
     },
     "6679555": {
-      "attempts": 48,
-      "last_attempt_utc": "2026-12-05T19:42:20.128896+00:00",
+      "attempts": 49,
+      "last_attempt_utc": "2026-12-05T19:55:09.149716+00:00",
       "last_error": null,
       "status": "PARTIAL"
     }
@@ -14034,7 +14034,7 @@
           "period": "2"
         },
         {
-          "away": "0",
+          "away": "6",
           "home": "0",
           "period": "3"
         },
@@ -21520,10 +21520,10 @@
       "away": {
         "name": "Carson-Newman",
         "ncaa_slug": "carson-newman",
-        "score": 24,
+        "score": 30,
         "winner": false
       },
-      "clock": "14:58",
+      "clock": "09:06",
       "date": "12/05/2026",
       "division": "d2",
       "final_message": "3RD",
@@ -21667,10 +21667,10 @@
         "score": 31,
         "winner": false
       },
-      "clock": "00:27",
+      "clock": "03:46",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
@@ -21679,7 +21679,7 @@
       },
       "id": "6679555",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1796490000",
       "start_time_et": "12:00 PM ET",
       "status": "live"
