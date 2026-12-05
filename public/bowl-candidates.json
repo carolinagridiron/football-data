@@ -151,12 +151,12 @@
         "name": "Toledo",
         "ncaa_slug": "toledo",
         "score": 17,
-        "winner": false
+        "winner": true
       },
-      "clock": "01:42",
+      "clock": "0:00",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "Buffalo",
         "ncaa_slug": "buffalo",
@@ -165,34 +165,34 @@
       },
       "id": "6679617",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1796490000",
       "start_time_et": "12:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Texas",
         "ncaa_slug": "texas",
-        "score": null,
+        "score": 0,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "14:26",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "1ST",
       "home": {
         "name": "Georgia",
         "ncaa_slug": "georgia",
-        "score": null,
+        "score": 0,
         "winner": false
       },
       "id": "6679618",
       "network": "",
-      "period": "",
+      "period": "1ST",
       "start_time_epoch": "1796504400",
       "start_time_et": "4:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -267,7 +267,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-05T20:47:14.941698+00:00",
+  "generated_at_utc": "2026-12-05T21:19:07.455121+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
