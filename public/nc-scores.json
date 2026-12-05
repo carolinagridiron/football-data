@@ -154,14 +154,14 @@
         "score": 17,
         "winner": false
       },
-      "clock": "02:00",
+      "clock": "20:00",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "2ND",
       "home": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
-        "score": 21,
+        "score": 24,
         "winner": false
       },
       "id": "6679555",
@@ -175,13 +175,13 @@
       "away": {
         "name": "Carson-Newman",
         "ncaa_slug": "carson-newman",
-        "score": 0,
+        "score": 7,
         "winner": false
       },
-      "clock": "02:42",
+      "clock": "13:17",
       "date": "12/05/2026",
       "division": "d2",
-      "final_message": "1ST",
+      "final_message": "2ND",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
@@ -190,13 +190,13 @@
       },
       "id": "6661131",
       "network": "",
-      "period": "1ST",
+      "period": "2ND",
       "start_time_epoch": "1796493600",
       "start_time_et": "1:00 PM ET",
       "status": "live"
     }
   ],
-  "generated_at_utc": "2026-12-05T18:26:56.061190+00:00",
+  "generated_at_utc": "2026-12-05T18:38:08.769288+00:00",
   "requested_weeks": [
     13,
     14,
