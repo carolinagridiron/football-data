@@ -1807,8 +1807,8 @@
       "status": "PARTIAL"
     },
     "6661131": {
-      "attempts": 44,
-      "last_attempt_utc": "2026-12-05T18:51:45.113404+00:00",
+      "attempts": 45,
+      "last_attempt_utc": "2026-12-05T18:57:13.267684+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -1843,8 +1843,8 @@
       "status": "PARTIAL"
     },
     "6679555": {
-      "attempts": 45,
-      "last_attempt_utc": "2026-12-05T18:51:44.780778+00:00",
+      "attempts": 46,
+      "last_attempt_utc": "2026-12-05T18:57:12.923414+00:00",
       "last_error": null,
       "status": "PARTIAL"
     }
@@ -14030,7 +14030,7 @@
         },
         {
           "away": "7",
-          "home": "7",
+          "home": "14",
           "period": "2"
         },
         {
@@ -21523,14 +21523,14 @@
         "score": 14,
         "winner": false
       },
-      "clock": "07:50",
+      "clock": "06:46",
       "date": "12/05/2026",
       "division": "d2",
       "final_message": "2ND",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": 21,
+        "score": 28,
         "winner": false
       },
       "id": "6661131",
