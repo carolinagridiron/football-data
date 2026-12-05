@@ -153,7 +153,7 @@
         "score": 7,
         "winner": false
       },
-      "clock": "20:00",
+      "clock": "14:11",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "2ND",
@@ -267,7 +267,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-05T18:51:42.933470+00:00",
+  "generated_at_utc": "2026-12-05T18:57:10.989663+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
