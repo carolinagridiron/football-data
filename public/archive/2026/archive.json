@@ -1807,8 +1807,8 @@
       "status": "PARTIAL"
     },
     "6661131": {
-      "attempts": 40,
-      "last_attempt_utc": "2026-12-05T17:20:13.018023+00:00",
+      "attempts": 41,
+      "last_attempt_utc": "2026-12-05T18:04:22.304031+00:00",
       "last_error": null,
       "status": "NO_DATA"
     },
@@ -1843,8 +1843,8 @@
       "status": "PARTIAL"
     },
     "6679555": {
-      "attempts": 41,
-      "last_attempt_utc": "2026-12-05T17:20:12.580375+00:00",
+      "attempts": 42,
+      "last_attempt_utc": "2026-12-05T18:04:21.968522+00:00",
       "last_error": null,
       "status": "PARTIAL"
     }
@@ -14243,11 +14243,11 @@
       "period_scores": [
         {
           "away": "7",
-          "home": "0",
+          "home": "7",
           "period": "1"
         },
         {
-          "away": "0",
+          "away": "3",
           "home": "0",
           "period": "2"
         },
@@ -21498,25 +21498,25 @@
       "away": {
         "name": "Carson-Newman",
         "ncaa_slug": "carson-newman",
-        "score": null,
+        "score": 0,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "14:55",
       "date": "12/05/2026",
       "division": "d2",
-      "final_message": "",
+      "final_message": "1ST",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": null,
+        "score": 0,
         "winner": false
       },
       "id": "6661131",
       "network": "",
-      "period": "",
+      "period": "1ST",
       "start_time_epoch": "1796493600",
       "start_time_et": "1:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     "6673907": {
       "away": {
@@ -21642,22 +21642,22 @@
       "away": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": 7,
+        "score": 10,
         "winner": false
       },
-      "clock": "10:34",
+      "clock": "10:48",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "1ST",
+      "final_message": "2ND",
       "home": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
-        "score": 0,
+        "score": 7,
         "winner": false
       },
       "id": "6679555",
       "network": "",
-      "period": "1ST",
+      "period": "2ND",
       "start_time_epoch": "1796490000",
       "start_time_et": "12:00 PM ET",
       "status": "live"
