@@ -102,17 +102,17 @@
       "away": {
         "name": "North Dakota St.",
         "ncaa_slug": "north-dakota-st",
-        "score": 20,
+        "score": 27,
         "winner": false
       },
-      "clock": "10:48",
+      "clock": "02:00",
       "date": "12/04/2026",
       "division": "fbs",
       "final_message": "4TH",
       "home": {
         "name": "New Mexico",
         "ncaa_slug": "new-mexico",
-        "score": 27,
+        "score": 30,
         "winner": false
       },
       "id": "6679616",
@@ -267,7 +267,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-05T05:36:21.038837+00:00",
+  "generated_at_utc": "2026-12-05T05:59:23.606134+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
