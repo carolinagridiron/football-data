@@ -5212,7 +5212,7 @@
         "score": 31,
         "winner": false
       },
-      "clock": "03:46",
+      "clock": "01:49",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -5236,7 +5236,7 @@
         "score": 10,
         "winner": false
       },
-      "clock": "15:00",
+      "clock": "11:37",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -5350,7 +5350,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-05T19:55:07.084622+00:00",
+  "generated_at_utc": "2026-12-05T20:03:26.066080+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"

@@ -154,7 +154,7 @@
         "score": 31,
         "winner": false
       },
-      "clock": "03:46",
+      "clock": "01:49",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -175,10 +175,10 @@
       "away": {
         "name": "Carson-Newman",
         "ncaa_slug": "carson-newman",
-        "score": 30,
+        "score": 36,
         "winner": false
       },
-      "clock": "09:06",
+      "clock": "05:23",
       "date": "12/05/2026",
       "division": "d2",
       "final_message": "3RD",
@@ -196,7 +196,7 @@
       "status": "live"
     }
   ],
-  "generated_at_utc": "2026-12-05T19:55:07.084622+00:00",
+  "generated_at_utc": "2026-12-05T20:03:26.066080+00:00",
   "requested_weeks": [
     13,
     14,
