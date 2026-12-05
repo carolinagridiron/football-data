@@ -1807,8 +1807,8 @@
       "status": "PARTIAL"
     },
     "6661131": {
-      "attempts": 43,
-      "last_attempt_utc": "2026-12-05T18:38:10.512731+00:00",
+      "attempts": 44,
+      "last_attempt_utc": "2026-12-05T18:51:45.113404+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -1843,8 +1843,8 @@
       "status": "PARTIAL"
     },
     "6679555": {
-      "attempts": 44,
-      "last_attempt_utc": "2026-12-05T18:38:10.180049+00:00",
+      "attempts": 45,
+      "last_attempt_utc": "2026-12-05T18:51:44.780778+00:00",
       "last_error": null,
       "status": "PARTIAL"
     }
@@ -14029,8 +14029,8 @@
           "period": "1"
         },
         {
-          "away": "0",
-          "home": "0",
+          "away": "7",
+          "home": "7",
           "period": "2"
         },
         {
@@ -21520,17 +21520,17 @@
       "away": {
         "name": "Carson-Newman",
         "ncaa_slug": "carson-newman",
-        "score": 7,
+        "score": 14,
         "winner": false
       },
-      "clock": "13:17",
+      "clock": "07:50",
       "date": "12/05/2026",
       "division": "d2",
       "final_message": "2ND",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": 14,
+        "score": 21,
         "winner": false
       },
       "id": "6661131",
