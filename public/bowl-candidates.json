@@ -129,10 +129,10 @@
         "score": 31,
         "winner": false
       },
-      "clock": "00:27",
+      "clock": "03:46",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
@@ -141,7 +141,7 @@
       },
       "id": "6679555",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1796490000",
       "start_time_et": "12:00 PM ET",
       "status": "live"
@@ -153,19 +153,19 @@
         "score": 10,
         "winner": false
       },
-      "clock": "01:56",
+      "clock": "15:00",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "Buffalo",
         "ncaa_slug": "buffalo",
-        "score": 6,
+        "score": 14,
         "winner": false
       },
       "id": "6679617",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1796490000",
       "start_time_et": "12:00 PM ET",
       "status": "live"
@@ -267,7 +267,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-05T19:42:18.291105+00:00",
+  "generated_at_utc": "2026-12-05T19:55:07.084622+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
