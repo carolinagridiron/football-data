@@ -1807,8 +1807,8 @@
       "status": "PARTIAL"
     },
     "6661131": {
-      "attempts": 49,
-      "last_attempt_utc": "2026-12-05T20:03:28.235903+00:00",
+      "attempts": 50,
+      "last_attempt_utc": "2026-12-05T20:12:05.060117+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -1843,8 +1843,8 @@
       "status": "PARTIAL"
     },
     "6679555": {
-      "attempts": 50,
-      "last_attempt_utc": "2026-12-05T20:03:27.904950+00:00",
+      "attempts": 51,
+      "last_attempt_utc": "2026-12-05T20:12:04.729359+00:00",
       "last_error": null,
       "status": "PARTIAL"
     }
@@ -14034,8 +14034,8 @@
           "period": "2"
         },
         {
-          "away": "12",
-          "home": "0",
+          "away": "14",
+          "home": "7",
           "period": "3"
         },
         {
@@ -14279,7 +14279,7 @@
           "period": "3"
         },
         {
-          "away": "7",
+          "away": "10",
           "home": "0",
           "period": "4"
         }
@@ -21520,17 +21520,17 @@
       "away": {
         "name": "Carson-Newman",
         "ncaa_slug": "carson-newman",
-        "score": 36,
+        "score": 38,
         "winner": false
       },
-      "clock": "05:23",
+      "clock": "01:05",
       "date": "12/05/2026",
       "division": "d2",
       "final_message": "3RD",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": 35,
+        "score": 42,
         "winner": false
       },
       "id": "6661131",
@@ -21664,10 +21664,10 @@
       "away": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": 31,
+        "score": 34,
         "winner": false
       },
-      "clock": "01:49",
+      "clock": "00:53",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "4TH",
