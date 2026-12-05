@@ -21528,22 +21528,22 @@
         "score": 59,
         "winner": false
       },
-      "clock": "15:00",
+      "clock": "0:00",
       "date": "12/05/2026",
       "division": "d2",
-      "final_message": "OT",
+      "final_message": "FINAL",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": 59,
-        "winner": false
+        "score": 62,
+        "winner": true
       },
       "id": "6661131",
       "network": "",
-      "period": "OT",
+      "period": "FINAL (OT)",
       "start_time_epoch": "1796493600",
       "start_time_et": "1:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     "6673907": {
       "away": {
