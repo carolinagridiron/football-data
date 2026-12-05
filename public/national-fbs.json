@@ -5257,17 +5257,17 @@
       "away": {
         "name": "Texas",
         "ncaa_slug": "texas",
-        "score": 3,
+        "score": 9,
         "winner": false
       },
-      "clock": "11:37",
+      "clock": "00:08",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "2ND",
       "home": {
         "name": "Georgia",
         "ncaa_slug": "georgia",
-        "score": 16,
+        "score": 24,
         "winner": false
       },
       "id": "6679618",
@@ -5350,7 +5350,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-05T22:07:57.150461+00:00",
+  "generated_at_utc": "2026-12-05T22:52:40.506533+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
