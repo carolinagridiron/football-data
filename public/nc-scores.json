@@ -151,10 +151,10 @@
       "away": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": 24,
+        "score": 31,
         "winner": false
       },
-      "clock": "03:12",
+      "clock": "00:27",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "3RD",
@@ -178,7 +178,7 @@
         "score": 24,
         "winner": false
       },
-      "clock": "15:00",
+      "clock": "14:58",
       "date": "12/05/2026",
       "division": "d2",
       "final_message": "3RD",
@@ -196,7 +196,7 @@
       "status": "live"
     }
   ],
-  "generated_at_utc": "2026-12-05T19:25:10.232784+00:00",
+  "generated_at_utc": "2026-12-05T19:42:18.291105+00:00",
   "requested_weeks": [
     13,
     14,
