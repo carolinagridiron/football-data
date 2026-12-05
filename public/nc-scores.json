@@ -151,10 +151,10 @@
       "away": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": 31,
+        "score": 34,
         "winner": false
       },
-      "clock": "01:49",
+      "clock": "00:53",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -175,17 +175,17 @@
       "away": {
         "name": "Carson-Newman",
         "ncaa_slug": "carson-newman",
-        "score": 36,
+        "score": 38,
         "winner": false
       },
-      "clock": "05:23",
+      "clock": "01:05",
       "date": "12/05/2026",
       "division": "d2",
       "final_message": "3RD",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": 35,
+        "score": 42,
         "winner": false
       },
       "id": "6661131",
@@ -196,7 +196,7 @@
       "status": "live"
     }
   ],
-  "generated_at_utc": "2026-12-05T20:03:26.066080+00:00",
+  "generated_at_utc": "2026-12-05T20:12:02.765836+00:00",
   "requested_weeks": [
     13,
     14,

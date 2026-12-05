@@ -126,10 +126,10 @@
       "away": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": 31,
+        "score": 34,
         "winner": false
       },
-      "clock": "01:49",
+      "clock": "00:53",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -153,14 +153,14 @@
         "score": 10,
         "winner": false
       },
-      "clock": "11:37",
+      "clock": "09:56",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "4TH",
       "home": {
         "name": "Buffalo",
         "ncaa_slug": "buffalo",
-        "score": 14,
+        "score": 16,
         "winner": false
       },
       "id": "6679617",
@@ -267,7 +267,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-05T20:03:26.066080+00:00",
+  "generated_at_utc": "2026-12-05T20:12:02.765836+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
