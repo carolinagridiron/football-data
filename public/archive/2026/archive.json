@@ -1807,10 +1807,10 @@
       "status": "PARTIAL"
     },
     "6661131": {
-      "attempts": 41,
-      "last_attempt_utc": "2026-12-05T18:04:22.304031+00:00",
+      "attempts": 42,
+      "last_attempt_utc": "2026-12-05T18:26:58.331982+00:00",
       "last_error": null,
-      "status": "NO_DATA"
+      "status": "PARTIAL"
     },
     "6673907": {
       "attempts": 1,
@@ -1843,8 +1843,8 @@
       "status": "PARTIAL"
     },
     "6679555": {
-      "attempts": 42,
-      "last_attempt_utc": "2026-12-05T18:04:21.968522+00:00",
+      "attempts": 43,
+      "last_attempt_utc": "2026-12-05T18:26:57.990786+00:00",
       "last_error": null,
       "status": "PARTIAL"
     }
@@ -14022,6 +14022,28 @@
         "name": "UNC Pembroke",
         "slug": "unc-pembroke"
       },
+      "period_scores": [
+        {
+          "away": "0",
+          "home": "14",
+          "period": "1"
+        },
+        {
+          "away": "0",
+          "home": "0",
+          "period": "2"
+        },
+        {
+          "away": "0",
+          "home": "0",
+          "period": "3"
+        },
+        {
+          "away": "0",
+          "home": "0",
+          "period": "4"
+        }
+      ],
       "venue": {
         "city": null,
         "stadium": null,
@@ -14247,8 +14269,8 @@
           "period": "1"
         },
         {
-          "away": "3",
-          "home": "0",
+          "away": "10",
+          "home": "14",
           "period": "2"
         },
         {
@@ -21501,14 +21523,14 @@
         "score": 0,
         "winner": false
       },
-      "clock": "14:55",
+      "clock": "02:42",
       "date": "12/05/2026",
       "division": "d2",
       "final_message": "1ST",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": 0,
+        "score": 14,
         "winner": false
       },
       "id": "6661131",
@@ -21642,17 +21664,17 @@
       "away": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": 10,
+        "score": 17,
         "winner": false
       },
-      "clock": "10:48",
+      "clock": "02:00",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "2ND",
       "home": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
-        "score": 7,
+        "score": 21,
         "winner": false
       },
       "id": "6679555",
