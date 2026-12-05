@@ -1807,8 +1807,8 @@
       "status": "PARTIAL"
     },
     "6661131": {
-      "attempts": 45,
-      "last_attempt_utc": "2026-12-05T18:57:13.267684+00:00",
+      "attempts": 46,
+      "last_attempt_utc": "2026-12-05T19:12:08.670127+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -1843,8 +1843,8 @@
       "status": "PARTIAL"
     },
     "6679555": {
-      "attempts": 46,
-      "last_attempt_utc": "2026-12-05T18:57:12.923414+00:00",
+      "attempts": 47,
+      "last_attempt_utc": "2026-12-05T19:12:08.172727+00:00",
       "last_error": null,
       "status": "PARTIAL"
     }
@@ -14029,8 +14029,8 @@
           "period": "1"
         },
         {
-          "away": "7",
-          "home": "14",
+          "away": "14",
+          "home": "21",
           "period": "2"
         },
         {
@@ -14274,7 +14274,7 @@
           "period": "2"
         },
         {
-          "away": "0",
+          "away": "7",
           "home": "0",
           "period": "3"
         },
@@ -21520,17 +21520,17 @@
       "away": {
         "name": "Carson-Newman",
         "ncaa_slug": "carson-newman",
-        "score": 14,
+        "score": 21,
         "winner": false
       },
-      "clock": "06:46",
+      "clock": "00:45",
       "date": "12/05/2026",
       "division": "d2",
       "final_message": "2ND",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": 28,
+        "score": 35,
         "winner": false
       },
       "id": "6661131",
@@ -21664,13 +21664,13 @@
       "away": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": 17,
+        "score": 24,
         "winner": false
       },
-      "clock": "20:00",
+      "clock": "08:44",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "3RD",
       "home": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
@@ -21679,7 +21679,7 @@
       },
       "id": "6679555",
       "network": "",
-      "period": "2ND",
+      "period": "3RD",
       "start_time_epoch": "1796490000",
       "start_time_et": "12:00 PM ET",
       "status": "live"
