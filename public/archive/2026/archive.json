@@ -1807,8 +1807,8 @@
       "status": "PARTIAL"
     },
     "6661131": {
-      "attempts": 53,
-      "last_attempt_utc": "2026-12-05T20:47:16.933667+00:00",
+      "attempts": 54,
+      "last_attempt_utc": "2026-12-05T21:19:09.387964+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -14039,9 +14039,14 @@
           "period": "3"
         },
         {
-          "away": "14",
-          "home": "7",
+          "away": "21",
+          "home": "17",
           "period": "4"
+        },
+        {
+          "away": "0",
+          "home": "0",
+          "period": "OT"
         }
       ],
       "venue": {
@@ -21520,22 +21525,22 @@
       "away": {
         "name": "Carson-Newman",
         "ncaa_slug": "carson-newman",
-        "score": 52,
+        "score": 59,
         "winner": false
       },
-      "clock": "04:49",
+      "clock": "15:00",
       "date": "12/05/2026",
       "division": "d2",
-      "final_message": "4TH",
+      "final_message": "OT",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": 49,
+        "score": 59,
         "winner": false
       },
       "id": "6661131",
       "network": "",
-      "period": "4TH",
+      "period": "OT",
       "start_time_epoch": "1796493600",
       "start_time_et": "1:00 PM ET",
       "status": "live"
