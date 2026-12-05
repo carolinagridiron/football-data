@@ -1807,8 +1807,8 @@
       "status": "PARTIAL"
     },
     "6661131": {
-      "attempts": 46,
-      "last_attempt_utc": "2026-12-05T19:12:08.670127+00:00",
+      "attempts": 47,
+      "last_attempt_utc": "2026-12-05T19:42:20.756526+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -1843,8 +1843,8 @@
       "status": "PARTIAL"
     },
     "6679555": {
-      "attempts": 47,
-      "last_attempt_utc": "2026-12-05T19:12:08.172727+00:00",
+      "attempts": 48,
+      "last_attempt_utc": "2026-12-05T19:42:20.128896+00:00",
       "last_error": null,
       "status": "PARTIAL"
     }
@@ -14029,7 +14029,7 @@
           "period": "1"
         },
         {
-          "away": "14",
+          "away": "17",
           "home": "21",
           "period": "2"
         },
@@ -14275,11 +14275,11 @@
         },
         {
           "away": "7",
-          "home": "0",
+          "home": "7",
           "period": "3"
         },
         {
-          "away": "0",
+          "away": "7",
           "home": "0",
           "period": "4"
         }
@@ -21520,13 +21520,13 @@
       "away": {
         "name": "Carson-Newman",
         "ncaa_slug": "carson-newman",
-        "score": 21,
+        "score": 24,
         "winner": false
       },
-      "clock": "00:45",
+      "clock": "14:58",
       "date": "12/05/2026",
       "division": "d2",
-      "final_message": "2ND",
+      "final_message": "3RD",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
@@ -21535,7 +21535,7 @@
       },
       "id": "6661131",
       "network": "",
-      "period": "2ND",
+      "period": "3RD",
       "start_time_epoch": "1796493600",
       "start_time_et": "1:00 PM ET",
       "status": "live"
@@ -21664,17 +21664,17 @@
       "away": {
         "name": "Wake Forest",
         "ncaa_slug": "wake-forest",
-        "score": 24,
+        "score": 31,
         "winner": false
       },
-      "clock": "08:44",
+      "clock": "00:27",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "3RD",
       "home": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
-        "score": 24,
+        "score": 31,
         "winner": false
       },
       "id": "6679555",
