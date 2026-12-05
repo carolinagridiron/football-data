@@ -154,7 +154,7 @@
         "score": 34,
         "winner": false
       },
-      "clock": "00:53",
+      "clock": "00:00",
       "date": "12/05/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -175,13 +175,13 @@
       "away": {
         "name": "Carson-Newman",
         "ncaa_slug": "carson-newman",
-        "score": 38,
+        "score": 45,
         "winner": false
       },
-      "clock": "01:05",
+      "clock": "09:49",
       "date": "12/05/2026",
       "division": "d2",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
@@ -190,13 +190,13 @@
       },
       "id": "6661131",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1796493600",
       "start_time_et": "1:00 PM ET",
       "status": "live"
     }
   ],
-  "generated_at_utc": "2026-12-05T20:12:02.765836+00:00",
+  "generated_at_utc": "2026-12-05T20:28:38.776434+00:00",
   "requested_weeks": [
     13,
     14,
