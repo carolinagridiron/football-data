@@ -1807,8 +1807,8 @@
       "status": "PARTIAL"
     },
     "6661131": {
-      "attempts": 51,
-      "last_attempt_utc": "2026-12-05T20:28:42.297638+00:00",
+      "attempts": 52,
+      "last_attempt_utc": "2026-12-05T20:35:01.595009+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -1843,8 +1843,8 @@
       "status": "PARTIAL"
     },
     "6679555": {
-      "attempts": 52,
-      "last_attempt_utc": "2026-12-05T20:28:41.620938+00:00",
+      "attempts": 53,
+      "last_attempt_utc": "2026-12-05T20:35:01.262528+00:00",
       "last_error": null,
       "status": "PARTIAL"
     }
@@ -14039,7 +14039,7 @@
           "period": "3"
         },
         {
-          "away": "7",
+          "away": "14",
           "home": "0",
           "period": "4"
         }
@@ -21520,10 +21520,10 @@
       "away": {
         "name": "Carson-Newman",
         "ncaa_slug": "carson-newman",
-        "score": 45,
+        "score": 52,
         "winner": false
       },
-      "clock": "09:49",
+      "clock": "06:40",
       "date": "12/05/2026",
       "division": "d2",
       "final_message": "4TH",
