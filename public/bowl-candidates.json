@@ -222,25 +222,25 @@
       "away": {
         "name": "North Texas",
         "ncaa_slug": "north-texas",
-        "score": 28,
+        "score": 38,
         "winner": false
       },
-      "clock": "02:34",
+      "clock": "0:00",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "UTSA",
         "ncaa_slug": "utsa",
-        "score": 28,
-        "winner": false
+        "score": 39,
+        "winner": true
       },
       "id": "6679620",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL (OT)",
       "start_time_epoch": "1796518800",
       "start_time_et": "8:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
@@ -267,7 +267,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-06T04:34:39.547232+00:00",
+  "generated_at_utc": "2026-12-06T05:31:53.615932+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
