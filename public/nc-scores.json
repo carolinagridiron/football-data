@@ -1,5 +1,5 @@
 {
-  "all_games_count": 147,
+  "all_games_count": 148,
   "errors": [],
   "game_count": 9,
   "games": [
@@ -220,7 +220,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-06T05:58:03.113390+00:00",
+  "generated_at_utc": "2026-12-06T07:09:06.853533+00:00",
   "requested_weeks": [
     13,
     14,
