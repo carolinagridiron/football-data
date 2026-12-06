@@ -5260,70 +5260,70 @@
         "score": 17,
         "winner": false
       },
-      "clock": "10:18",
+      "clock": "0:00",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "Georgia",
         "ncaa_slug": "georgia",
-        "score": 24,
-        "winner": false
+        "score": 34,
+        "winner": true
       },
       "id": "6679618",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1796504400",
       "start_time_et": "4:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "UCLA",
         "ncaa_slug": "ucla",
-        "score": null,
+        "score": 6,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "08:44",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "1ST",
       "home": {
         "name": "Indiana",
         "ncaa_slug": "indiana",
-        "score": null,
+        "score": 0,
         "winner": false
       },
       "id": "6679619",
       "network": "",
-      "period": "",
+      "period": "1ST",
       "start_time_epoch": "1796518800",
       "start_time_et": "8:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
         "name": "North Texas",
         "ncaa_slug": "north-texas",
-        "score": null,
+        "score": 0,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "08:54",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "1ST",
       "home": {
         "name": "UTSA",
         "ncaa_slug": "utsa",
-        "score": null,
+        "score": 6,
         "winner": false
       },
       "id": "6679620",
       "network": "",
-      "period": "",
+      "period": "1ST",
       "start_time_epoch": "1796518800",
       "start_time_et": "8:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -5350,7 +5350,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-06T00:15:58.367093+00:00",
+  "generated_at_utc": "2026-12-06T01:27:37.877056+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
