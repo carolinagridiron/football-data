@@ -5281,46 +5281,46 @@
       "away": {
         "name": "UCLA",
         "ncaa_slug": "ucla",
-        "score": 14,
+        "score": 21,
         "winner": false
       },
-      "clock": "05:35",
+      "clock": "0:00",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "FINAL",
       "home": {
         "name": "Indiana",
         "ncaa_slug": "indiana",
-        "score": 23,
-        "winner": false
+        "score": 31,
+        "winner": true
       },
       "id": "6679619",
       "network": "",
-      "period": "3RD",
+      "period": "FINAL",
       "start_time_epoch": "1796518800",
       "start_time_et": "8:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "North Texas",
         "ncaa_slug": "north-texas",
-        "score": 17,
+        "score": 28,
         "winner": false
       },
-      "clock": "08:56",
+      "clock": "02:34",
       "date": "12/05/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "4TH",
       "home": {
         "name": "UTSA",
         "ncaa_slug": "utsa",
-        "score": 21,
+        "score": 28,
         "winner": false
       },
       "id": "6679620",
       "network": "",
-      "period": "3RD",
+      "period": "4TH",
       "start_time_epoch": "1796518800",
       "start_time_et": "8:00 PM ET",
       "status": "live"
@@ -5350,7 +5350,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-06T03:28:37.901820+00:00",
+  "generated_at_utc": "2026-12-06T04:34:39.547232+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
