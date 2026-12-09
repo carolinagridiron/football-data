@@ -1812,6 +1812,12 @@
       "last_error": null,
       "status": "PARTIAL"
     },
+    "6661134": {
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-09T05:35:47.188217+00:00",
+      "last_error": null,
+      "status": "NO_DATA"
+    },
     "6673907": {
       "attempts": 1,
       "last_attempt_utc": "2026-11-26T21:53:32.275836+00:00",
@@ -14049,6 +14055,24 @@
           "period": "OT"
         }
       ],
+      "venue": {
+        "city": null,
+        "stadium": null,
+        "state": null
+      }
+    },
+    "6661134": {
+      "id": "6661134",
+      "ncaa_away": {
+        "id": "2134",
+        "name": "Ferris St.",
+        "slug": "ferris-st"
+      },
+      "ncaa_home": {
+        "id": "235",
+        "name": "UNC Pembroke",
+        "slug": "unc-pembroke"
+      },
       "venue": {
         "city": null,
         "stadium": null,
