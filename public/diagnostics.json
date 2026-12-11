@@ -2,7 +2,7 @@
   "configured_school_count": 32,
   "errors": [],
   "games_collected": 9,
-  "generated_at_utc": "2026-12-11T16:31:30.726621+00:00",
+  "generated_at_utc": "2026-12-11T17:59:15.169964+00:00",
   "note": "Not seen does not imply missing coverage: a school may have no game in the requested weeks.",
   "requested_weeks": [
     13,
