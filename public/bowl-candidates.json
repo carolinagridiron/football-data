@@ -1,6 +1,6 @@
 {
   "classification": "DATE_WINDOW_CANDIDATES_NOT_VERIFIED_BOWLS",
-  "game_count": 11,
+  "game_count": 22,
   "games": [
     {
       "away": {
@@ -265,9 +265,273 @@
       "start_time_epoch": "1797105600",
       "start_time_et": "3:00 PM ET",
       "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Kennesaw St.",
+        "ncaa_slug": "kennesaw-st",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/15/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Tulsa",
+        "ncaa_slug": "tulsa",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679716",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1797373800",
+      "start_time_et": "5:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Buffalo",
+        "ncaa_slug": "buffalo",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/15/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "North Texas",
+        "ncaa_slug": "north-texas",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679701",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1797386400",
+      "start_time_et": "9:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "South Alabama",
+        "ncaa_slug": "south-ala",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/16/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Fresno St.",
+        "ncaa_slug": "fresno-st",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679717",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1797467400",
+      "start_time_et": "7:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "UConn",
+        "ncaa_slug": "uconn",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/18/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Fla. Atlantic",
+        "ncaa_slug": "fla-atlantic",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679718",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1797609600",
+      "start_time_et": "11:00 AM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Cincinnati",
+        "ncaa_slug": "cincinnati",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/18/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Alabama",
+        "ncaa_slug": "alabama",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679719",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1797622200",
+      "start_time_et": "2:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Indiana",
+        "ncaa_slug": "indiana",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/18/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "BYU",
+        "ncaa_slug": "byu",
+        "score": null,
+        "winner": false
+      },
+      "id": "6677591",
+      "network": "ESPN",
+      "period": "",
+      "start_time_epoch": "1797642000",
+      "start_time_et": "8:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Iowa",
+        "ncaa_slug": "iowa",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/19/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Tennessee",
+        "ncaa_slug": "tennessee",
+        "score": null,
+        "winner": false
+      },
+      "id": "6677592",
+      "network": "ESPN",
+      "period": "",
+      "start_time_epoch": "1797699600",
+      "start_time_et": "12:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Boise St.",
+        "ncaa_slug": "boise-st",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/19/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Texas",
+        "ncaa_slug": "texas",
+        "score": null,
+        "winner": false
+      },
+      "id": "6677588",
+      "network": "TNT",
+      "period": "",
+      "start_time_epoch": "1797712200",
+      "start_time_et": "3:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Texas Tech",
+        "ncaa_slug": "texas-tech",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/19/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Miami (FL)",
+        "ncaa_slug": "miami-fl",
+        "score": null,
+        "winner": false
+      },
+      "id": "6677595",
+      "network": "TNT",
+      "period": "",
+      "start_time_epoch": "1797726600",
+      "start_time_et": "7:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "App State",
+        "ncaa_slug": "appalachian-st",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/21/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Middle Tenn.",
+        "ncaa_slug": "middle-tenn",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679720",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1797868800",
+      "start_time_et": "11:00 AM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Western Mich.",
+        "ncaa_slug": "western-mich",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/21/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Texas St.",
+        "ncaa_slug": "texas-st",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679721",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1797881400",
+      "start_time_et": "2:30 PM ET",
+      "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-11T23:42:04.423823+00:00",
+  "generated_at_utc": "2026-12-12T06:29:16.791991+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"

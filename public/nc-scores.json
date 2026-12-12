@@ -1,152 +1,8 @@
 {
-  "all_games_count": 149,
+  "all_games_count": 56,
   "errors": [],
-  "game_count": 9,
+  "game_count": 4,
   "games": [
-    {
-      "away": {
-        "name": "App State",
-        "ncaa_slug": "appalachian-st",
-        "score": 13,
-        "winner": false
-      },
-      "clock": "0:00",
-      "date": "11/27/2026",
-      "division": "fbs",
-      "final_message": "FINAL",
-      "home": {
-        "name": "South Alabama",
-        "ncaa_slug": "south-ala",
-        "score": 20,
-        "winner": true
-      },
-      "id": "6604349",
-      "network": "",
-      "period": "FINAL",
-      "start_time_epoch": "1795809600",
-      "start_time_et": "3:00 PM ET",
-      "status": "final"
-    },
-    {
-      "away": {
-        "name": "Navy",
-        "ncaa_slug": "navy",
-        "score": 28,
-        "winner": true
-      },
-      "clock": "0:00",
-      "date": "11/28/2026",
-      "division": "fbs",
-      "final_message": "FINAL",
-      "home": {
-        "name": "Charlotte",
-        "ncaa_slug": "charlotte",
-        "score": 26,
-        "winner": false
-      },
-      "id": "6604240",
-      "network": "",
-      "period": "FINAL",
-      "start_time_epoch": "1795885200",
-      "start_time_et": "12:00 PM ET",
-      "status": "final"
-    },
-    {
-      "away": {
-        "name": "NC State",
-        "ncaa_slug": "north-carolina-st",
-        "score": 6,
-        "winner": false
-      },
-      "clock": "0:00",
-      "date": "11/28/2026",
-      "division": "fbs",
-      "final_message": "FINAL",
-      "home": {
-        "name": "North Carolina",
-        "ncaa_slug": "north-carolina",
-        "score": 35,
-        "winner": true
-      },
-      "id": "6640405",
-      "network": "",
-      "period": "FINAL",
-      "start_time_epoch": "1795885200",
-      "start_time_et": "12:00 PM ET",
-      "status": "final"
-    },
-    {
-      "away": {
-        "name": "Newberry",
-        "ncaa_slug": "newberry",
-        "score": 41,
-        "winner": false
-      },
-      "clock": "0:00",
-      "date": "11/28/2026",
-      "division": "d2",
-      "final_message": "FINAL",
-      "home": {
-        "name": "UNC Pembroke",
-        "ncaa_slug": "unc-pembroke",
-        "score": 44,
-        "winner": true
-      },
-      "id": "6661124",
-      "network": "",
-      "period": "FINAL (2OT)",
-      "start_time_epoch": "1795888800",
-      "start_time_et": "1:00 PM ET",
-      "status": "final"
-    },
-    {
-      "away": {
-        "name": "Fla. Atlantic",
-        "ncaa_slug": "fla-atlantic",
-        "score": 42,
-        "winner": true
-      },
-      "clock": "0:00",
-      "date": "11/28/2026",
-      "division": "fbs",
-      "final_message": "FINAL",
-      "home": {
-        "name": "East Carolina",
-        "ncaa_slug": "east-carolina",
-        "score": 16,
-        "winner": false
-      },
-      "id": "6604299",
-      "network": "",
-      "period": "FINAL",
-      "start_time_epoch": "1795888800",
-      "start_time_et": "1:00 PM ET",
-      "status": "final"
-    },
-    {
-      "away": {
-        "name": "Duke",
-        "ncaa_slug": "duke",
-        "score": 7,
-        "winner": false
-      },
-      "clock": "0:00",
-      "date": "11/28/2026",
-      "division": "fbs",
-      "final_message": "FINAL",
-      "home": {
-        "name": "Wake Forest",
-        "ncaa_slug": "wake-forest",
-        "score": 31,
-        "winner": true
-      },
-      "id": "6603677",
-      "network": "",
-      "period": "FINAL",
-      "start_time_epoch": "1795897800",
-      "start_time_et": "3:30 PM ET",
-      "status": "final"
-    },
     {
       "away": {
         "name": "Wake Forest",
@@ -218,29 +74,53 @@
       "start_time_epoch": "1797094800",
       "start_time_et": "12:00 PM ET",
       "status": "pre"
+    },
+    {
+      "away": {
+        "name": "App State",
+        "ncaa_slug": "appalachian-st",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/21/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Middle Tenn.",
+        "ncaa_slug": "middle-tenn",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679720",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1797868800",
+      "start_time_et": "11:00 AM ET",
+      "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-11T23:42:04.423823+00:00",
+  "generated_at_utc": "2026-12-12T06:29:16.791991+00:00",
   "requested_weeks": [
-    13,
     14,
-    15
+    15,
+    16
   ],
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)",
   "successful_endpoints": [
-    "fbs/13",
     "fbs/14",
     "fbs/15",
-    "fcs/13",
+    "fbs/16",
     "fcs/14",
     "fcs/15",
-    "d2/13",
+    "fcs/16",
     "d2/14",
     "d2/15",
-    "d3/13",
+    "d2/16",
     "d3/14",
-    "d3/15"
+    "d3/15",
+    "d3/16"
   ]
 }
