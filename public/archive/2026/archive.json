@@ -1813,8 +1813,8 @@
       "status": "PARTIAL"
     },
     "6661134": {
-      "attempts": 34,
-      "last_attempt_utc": "2026-12-11T23:42:06.581327+00:00",
+      "attempts": 35,
+      "last_attempt_utc": "2026-12-12T06:29:18.642230+00:00",
       "last_error": null,
       "status": "NO_DATA"
     },
@@ -21736,6 +21736,30 @@
       "start_time_epoch": "1796490000",
       "start_time_et": "12:00 PM ET",
       "status": "final"
+    },
+    "6679720": {
+      "away": {
+        "name": "App State",
+        "ncaa_slug": "appalachian-st",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/21/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Middle Tenn.",
+        "ncaa_slug": "middle-tenn",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679720",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1797868800",
+      "start_time_et": "11:00 AM ET",
+      "status": "pre"
     }
   },
   "schema_version": 1,
