@@ -53,8 +53,8 @@
     },
     {
       "away": {
-        "name": "Ferris St.",
-        "ncaa_slug": "ferris-st",
+        "name": "UNC Pembroke",
+        "ncaa_slug": "unc-pembroke",
         "score": null,
         "winner": false
       },
@@ -63,8 +63,8 @@
       "division": "d2",
       "final_message": "",
       "home": {
-        "name": "UNC Pembroke",
-        "ncaa_slug": "unc-pembroke",
+        "name": "Ferris St.",
+        "ncaa_slug": "ferris-st",
         "score": null,
         "winner": false
       },
@@ -100,7 +100,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-12T06:29:16.791991+00:00",
+  "generated_at_utc": "2026-12-12T12:29:12.013072+00:00",
   "requested_weeks": [
     14,
     15,
