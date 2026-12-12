@@ -1,5 +1,5 @@
 {
-  "all_games_count": 56,
+  "all_games_count": 57,
   "errors": [],
   "game_count": 4,
   "games": [
@@ -55,25 +55,25 @@
       "away": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
-        "score": null,
+        "score": 10,
         "winner": false
       },
       "clock": "0:00",
       "date": "12/12/2026",
       "division": "d2",
-      "final_message": "",
+      "final_message": "FINAL",
       "home": {
         "name": "Ferris St.",
         "ncaa_slug": "ferris-st",
-        "score": null,
-        "winner": false
+        "score": 42,
+        "winner": true
       },
       "id": "6661134",
       "network": "ESPN+",
-      "period": "",
+      "period": "FINAL",
       "start_time_epoch": "1797094800",
       "start_time_et": "12:00 PM ET",
-      "status": "pre"
+      "status": "final"
     },
     {
       "away": {
@@ -100,7 +100,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-12T12:29:12.013072+00:00",
+  "generated_at_utc": "2026-12-12T22:39:53.735936+00:00",
   "requested_weeks": [
     14,
     15,

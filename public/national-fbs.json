@@ -5329,25 +5329,25 @@
       "away": {
         "name": "Navy",
         "ncaa_slug": "navy",
-        "score": null,
+        "score": 24,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "04:03",
       "date": "12/12/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "4TH",
       "home": {
         "name": "Army West Point",
         "ncaa_slug": "army",
-        "score": null,
+        "score": 17,
         "winner": false
       },
       "id": "6603858",
       "network": "",
-      "period": "",
+      "period": "4TH",
       "start_time_epoch": "1797105600",
       "start_time_et": "3:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -5614,7 +5614,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-12T12:29:12.013072+00:00",
+  "generated_at_utc": "2026-12-12T22:39:53.735936+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
