@@ -37,7 +37,7 @@
       "clock": "0:00",
       "date": "12/05/2026",
       "division": "d2",
-      "final_message": "FINAL",
+      "final_message": "FINAL (OT)",
       "home": {
         "name": "UNC Pembroke",
         "ncaa_slug": "unc-pembroke",
@@ -100,7 +100,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-16T07:19:53.715107+00:00",
+  "generated_at_utc": "2026-12-16T15:54:34.051367+00:00",
   "requested_weeks": [
     14,
     15,
