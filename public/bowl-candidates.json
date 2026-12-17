@@ -318,25 +318,25 @@
       "away": {
         "name": "South Alabama",
         "ncaa_slug": "south-ala",
-        "score": null,
+        "score": 7,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "09:10",
       "date": "12/16/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "3RD",
       "home": {
         "name": "Fresno St.",
         "ncaa_slug": "fresno-st",
-        "score": null,
+        "score": 31,
         "winner": false
       },
       "id": "6679717",
       "network": "",
-      "period": "",
+      "period": "3RD",
       "start_time_epoch": "1797467400",
       "start_time_et": "7:30 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -531,7 +531,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-16T22:33:20.361492+00:00",
+  "generated_at_utc": "2026-12-17T02:44:17.335397+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
