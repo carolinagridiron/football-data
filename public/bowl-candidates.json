@@ -343,12 +343,12 @@
         "name": "UConn",
         "ncaa_slug": "uconn",
         "score": 42,
-        "winner": false
+        "winner": true
       },
-      "clock": "00:07",
+      "clock": "0:00",
       "date": "12/18/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "Fla. Atlantic",
         "ncaa_slug": "fla-atlantic",
@@ -357,31 +357,31 @@
       },
       "id": "6679718",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1797609600",
       "start_time_et": "11:00 AM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Cincinnati",
         "ncaa_slug": "cincinnati",
-        "score": 0,
+        "score": 27,
         "winner": false
       },
-      "clock": "14:17",
+      "clock": "01:00",
       "date": "12/18/2026",
       "division": "fbs",
-      "final_message": "1ST",
+      "final_message": "4TH",
       "home": {
         "name": "Alabama",
         "ncaa_slug": "alabama",
-        "score": 0,
+        "score": 37,
         "winner": false
       },
       "id": "6679719",
       "network": "",
-      "period": "1ST",
+      "period": "4TH",
       "start_time_epoch": "1797622200",
       "start_time_et": "2:30 PM ET",
       "status": "live"
@@ -531,7 +531,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-18T19:36:30.160674+00:00",
+  "generated_at_utc": "2026-12-18T23:01:57.815847+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
