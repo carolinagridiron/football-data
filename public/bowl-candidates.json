@@ -1,6 +1,6 @@
 {
   "classification": "DATE_WINDOW_CANDIDATES_NOT_VERIFIED_BOWLS",
-  "game_count": 22,
+  "game_count": 38,
   "games": [
     {
       "away": {
@@ -390,25 +390,25 @@
       "away": {
         "name": "Indiana",
         "ncaa_slug": "indiana",
-        "score": 7,
+        "score": 21,
         "winner": false
       },
-      "clock": "10:25",
+      "clock": "0:00",
       "date": "12/18/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "FINAL",
       "home": {
         "name": "BYU",
         "ncaa_slug": "byu",
-        "score": 14,
-        "winner": false
+        "score": 31,
+        "winner": true
       },
       "id": "6677591",
       "network": "ESPN",
-      "period": "2ND",
+      "period": "FINAL",
       "start_time_epoch": "1797642000",
       "start_time_et": "8:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
@@ -529,9 +529,393 @@
       "start_time_epoch": "1797881400",
       "start_time_et": "2:30 PM ET",
       "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Delaware",
+        "ncaa_slug": "delaware",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/22/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Miami (OH)",
+        "ncaa_slug": "miami-oh",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679722",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1797964200",
+      "start_time_et": "1:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Toledo",
+        "ncaa_slug": "toledo",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/22/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Ga. Southern",
+        "ncaa_slug": "ga-southern",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679700",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1797976800",
+      "start_time_et": "5:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Arizona St.",
+        "ncaa_slug": "arizona-st",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/22/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Washington",
+        "ncaa_slug": "washington",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679723",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1797989400",
+      "start_time_et": "8:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Louisiana",
+        "ncaa_slug": "la-lafayette",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/23/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Jacksonville St.",
+        "ncaa_slug": "jacksonville-st",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679724",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798052400",
+      "start_time_et": "2:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "UTSA",
+        "ncaa_slug": "utsa",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/23/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Air Force",
+        "ncaa_slug": "air-force",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679725",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798065000",
+      "start_time_et": "5:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Stanford",
+        "ncaa_slug": "stanford",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/23/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Oregon St.",
+        "ncaa_slug": "oregon-st",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679693",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798072200",
+      "start_time_et": "7:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Liberty",
+        "ncaa_slug": "liberty",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/23/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "New Mexico",
+        "ncaa_slug": "new-mexico",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679726",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798077600",
+      "start_time_et": "9:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Wyoming",
+        "ncaa_slug": "wyoming",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/24/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Tulane",
+        "ncaa_slug": "tulane",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679727",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798140600",
+      "start_time_et": "2:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "San Diego St.",
+        "ncaa_slug": "san-diego-st",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/24/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "UNLV",
+        "ncaa_slug": "unlv",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679728",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798156800",
+      "start_time_et": "7:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Virginia",
+        "ncaa_slug": "virginia",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/26/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Northwestern",
+        "ncaa_slug": "northwestern",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679729",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798304400",
+      "start_time_et": "12:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "James Madison",
+        "ncaa_slug": "james-madison",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/26/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Pittsburgh",
+        "ncaa_slug": "pittsburgh",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679713",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798311600",
+      "start_time_et": "2:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Illinois",
+        "ncaa_slug": "illinois",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/26/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "North Carolina",
+        "ncaa_slug": "north-carolina",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679730",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798317000",
+      "start_time_et": "3:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Marshall",
+        "ncaa_slug": "marshall",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/26/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Central Mich.",
+        "ncaa_slug": "central-mich",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679731",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798324200",
+      "start_time_et": "5:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Minnesota",
+        "ncaa_slug": "minnesota",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/26/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "UCF",
+        "ncaa_slug": "ucf",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679732",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798331400",
+      "start_time_et": "7:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Army West Point",
+        "ncaa_slug": "army",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/28/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Virginia Tech",
+        "ncaa_slug": "virginia-tech",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679733",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798484400",
+      "start_time_et": "2:00 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Duke",
+        "ncaa_slug": "duke",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/28/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Arizona",
+        "ncaa_slug": "arizona",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679734",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798495200",
+      "start_time_et": "5:00 PM ET",
+      "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-19T01:57:33.896445+00:00",
+  "generated_at_utc": "2026-12-19T07:39:42.331883+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"

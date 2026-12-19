@@ -1,56 +1,8 @@
 {
-  "all_games_count": 61,
+  "all_games_count": 44,
   "errors": [],
   "game_count": 4,
   "games": [
-    {
-      "away": {
-        "name": "Wake Forest",
-        "ncaa_slug": "wake-forest",
-        "score": 34,
-        "winner": true
-      },
-      "clock": "0:00",
-      "date": "12/05/2026",
-      "division": "fbs",
-      "final_message": "FINAL",
-      "home": {
-        "name": "Miami (FL)",
-        "ncaa_slug": "miami-fl",
-        "score": 31,
-        "winner": false
-      },
-      "id": "6679555",
-      "network": "",
-      "period": "FINAL",
-      "start_time_epoch": "1796490000",
-      "start_time_et": "12:00 PM ET",
-      "status": "final"
-    },
-    {
-      "away": {
-        "name": "Carson-Newman",
-        "ncaa_slug": "carson-newman",
-        "score": 59,
-        "winner": false
-      },
-      "clock": "0:00",
-      "date": "12/05/2026",
-      "division": "d2",
-      "final_message": "FINAL (OT)",
-      "home": {
-        "name": "UNC Pembroke",
-        "ncaa_slug": "unc-pembroke",
-        "score": 62,
-        "winner": true
-      },
-      "id": "6661131",
-      "network": "",
-      "period": "FINAL (OT)",
-      "start_time_epoch": "1796493600",
-      "start_time_et": "1:00 PM ET",
-      "status": "final"
-    },
     {
       "away": {
         "name": "UNC Pembroke",
@@ -98,29 +50,77 @@
       "start_time_epoch": "1797868800",
       "start_time_et": "11:00 AM ET",
       "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Illinois",
+        "ncaa_slug": "illinois",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/26/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "North Carolina",
+        "ncaa_slug": "north-carolina",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679730",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798317000",
+      "start_time_et": "3:30 PM ET",
+      "status": "pre"
+    },
+    {
+      "away": {
+        "name": "Duke",
+        "ncaa_slug": "duke",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/28/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Arizona",
+        "ncaa_slug": "arizona",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679734",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798495200",
+      "start_time_et": "5:00 PM ET",
+      "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-19T01:57:33.896445+00:00",
+  "generated_at_utc": "2026-12-19T07:39:42.331883+00:00",
   "requested_weeks": [
-    14,
     15,
-    16
+    16,
+    17
   ],
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)",
   "successful_endpoints": [
-    "fbs/14",
     "fbs/15",
     "fbs/16",
-    "fcs/14",
+    "fbs/17",
     "fcs/15",
     "fcs/16",
-    "d2/14",
+    "fcs/17",
     "d2/15",
     "d2/16",
-    "d3/14",
+    "d2/17",
     "d3/15",
-    "d3/16"
+    "d3/16",
+    "d3/17"
   ]
 }

@@ -2,12 +2,12 @@
   "configured_school_count": 32,
   "errors": [],
   "games_collected": 4,
-  "generated_at_utc": "2026-12-19T01:57:33.896445+00:00",
+  "generated_at_utc": "2026-12-19T07:39:42.331883+00:00",
   "note": "Not seen does not imply missing coverage: a school may have no game in the requested weeks.",
   "requested_weeks": [
-    14,
     15,
-    16
+    16,
+    17
   ],
   "schools_not_seen_in_requested_weeks": [
     "barton",
@@ -17,7 +17,6 @@
     "charlotte",
     "chowan",
     "davidson",
-    "duke",
     "east-carolina",
     "elizabeth-city-st",
     "elon",
@@ -33,31 +32,32 @@
     "nc-at",
     "nc-central",
     "nc-wesleyan",
-    "north-carolina",
     "north-carolina-st",
     "shaw",
+    "wake-forest",
     "western-caro",
     "wingate",
     "winston-salem"
   ],
   "schools_seen_in_requested_weeks": [
     "appalachian-st",
-    "unc-pembroke",
-    "wake-forest"
+    "duke",
+    "north-carolina",
+    "unc-pembroke"
   ],
   "season": 2026,
   "successful_endpoints": [
-    "fbs/14",
     "fbs/15",
     "fbs/16",
-    "fcs/14",
+    "fbs/17",
     "fcs/15",
     "fcs/16",
-    "d2/14",
+    "fcs/17",
     "d2/15",
     "d2/16",
-    "d3/14",
+    "d2/17",
     "d3/15",
-    "d3/16"
+    "d3/16",
+    "d3/17"
   ]
 }
