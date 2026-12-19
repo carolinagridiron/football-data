@@ -414,49 +414,49 @@
       "away": {
         "name": "Iowa",
         "ncaa_slug": "iowa",
-        "score": 16,
-        "winner": false
+        "score": 25,
+        "winner": true
       },
-      "clock": "00:10",
+      "clock": "0:00",
       "date": "12/19/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "FINAL",
       "home": {
         "name": "Tennessee",
         "ncaa_slug": "tennessee",
-        "score": 7,
+        "score": 24,
         "winner": false
       },
       "id": "6677592",
       "network": "ESPN",
-      "period": "2ND",
+      "period": "FINAL",
       "start_time_epoch": "1797699600",
       "start_time_et": "12:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Boise St.",
         "ncaa_slug": "boise-st",
-        "score": null,
+        "score": 0,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "02:00",
       "date": "12/19/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "2ND",
       "home": {
         "name": "Texas",
         "ncaa_slug": "texas",
-        "score": null,
+        "score": 14,
         "winner": false
       },
       "id": "6677588",
       "network": "TNT",
-      "period": "",
+      "period": "2ND",
       "start_time_epoch": "1797712200",
       "start_time_et": "3:30 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -915,7 +915,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-19T19:02:12.516271+00:00",
+  "generated_at_utc": "2026-12-19T21:57:42.761257+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
