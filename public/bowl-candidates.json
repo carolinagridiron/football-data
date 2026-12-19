@@ -369,46 +369,46 @@
         "score": 27,
         "winner": false
       },
-      "clock": "01:00",
+      "clock": "0:00",
       "date": "12/18/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "Alabama",
         "ncaa_slug": "alabama",
         "score": 37,
-        "winner": false
+        "winner": true
       },
       "id": "6679719",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1797622200",
       "start_time_et": "2:30 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Indiana",
         "ncaa_slug": "indiana",
-        "score": null,
+        "score": 7,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "10:25",
       "date": "12/18/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "2ND",
       "home": {
         "name": "BYU",
         "ncaa_slug": "byu",
-        "score": null,
+        "score": 14,
         "winner": false
       },
       "id": "6677591",
       "network": "ESPN",
-      "period": "",
+      "period": "2ND",
       "start_time_epoch": "1797642000",
       "start_time_et": "8:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -531,7 +531,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-18T23:01:57.815847+00:00",
+  "generated_at_utc": "2026-12-19T01:57:33.896445+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
