@@ -414,25 +414,25 @@
       "away": {
         "name": "Iowa",
         "ncaa_slug": "iowa",
-        "score": null,
+        "score": 16,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "00:10",
       "date": "12/19/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "2ND",
       "home": {
         "name": "Tennessee",
         "ncaa_slug": "tennessee",
-        "score": null,
+        "score": 7,
         "winner": false
       },
       "id": "6677592",
       "network": "ESPN",
-      "period": "",
+      "period": "2ND",
       "start_time_epoch": "1797699600",
       "start_time_et": "12:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -915,7 +915,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-19T10:37:50.218218+00:00",
+  "generated_at_utc": "2026-12-19T19:02:12.516271+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
