@@ -462,25 +462,25 @@
       "away": {
         "name": "Texas Tech",
         "ncaa_slug": "texas-tech",
-        "score": null,
+        "score": 33,
         "winner": false
       },
       "clock": "0:00",
       "date": "12/19/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "FINAL (2OT)",
       "home": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
-        "score": null,
-        "winner": false
+        "score": 35,
+        "winner": true
       },
       "id": "6677595",
       "network": "TNT",
-      "period": "",
+      "period": "FINAL (2OT)",
       "start_time_epoch": "1797726600",
       "start_time_et": "7:30 PM ET",
-      "status": "pre"
+      "status": "final"
     },
     {
       "away": {
@@ -915,7 +915,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-20T00:37:50.760169+00:00",
+  "generated_at_utc": "2026-12-20T05:39:13.484027+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
