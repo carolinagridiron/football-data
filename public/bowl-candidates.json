@@ -438,25 +438,25 @@
       "away": {
         "name": "Boise St.",
         "ncaa_slug": "boise-st",
-        "score": 0,
+        "score": 18,
         "winner": false
       },
-      "clock": "02:00",
+      "clock": "0:00",
       "date": "12/19/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "FINAL",
       "home": {
         "name": "Texas",
         "ncaa_slug": "texas",
-        "score": 14,
-        "winner": false
+        "score": 44,
+        "winner": true
       },
       "id": "6677588",
       "network": "TNT",
-      "period": "2ND",
+      "period": "FINAL",
       "start_time_epoch": "1797712200",
       "start_time_et": "3:30 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
@@ -915,7 +915,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-19T21:57:42.761257+00:00",
+  "generated_at_utc": "2026-12-20T00:37:50.760169+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
