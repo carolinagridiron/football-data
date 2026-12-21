@@ -29,17 +29,17 @@
     },
     {
       "away": {
-        "name": "App State",
+        "name": "Appalachian State",
         "ncaa_slug": "appalachian-st",
-        "score": 38,
+        "score": 45,
         "winner": false
       },
-      "clock": "15:00",
+      "clock": "10:42",
       "date": "12/21/2026",
       "division": "fbs",
       "final_message": "4TH",
       "home": {
-        "name": "Middle Tenn.",
+        "name": "Middle Tennessee",
         "ncaa_slug": "middle-tenn",
         "score": 7,
         "winner": false
