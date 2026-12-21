@@ -34,7 +34,7 @@
         "score": 45,
         "winner": false
       },
-      "clock": "1:55",
+      "clock": "0:00",
       "date": "12/21/2026",
       "division": "fbs",
       "final_message": "4TH",
@@ -46,10 +46,10 @@
       },
       "id": "6679720",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1797868800",
       "start_time_et": "11:00 AM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
