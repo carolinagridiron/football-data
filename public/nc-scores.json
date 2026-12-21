@@ -31,25 +31,25 @@
       "away": {
         "name": "App State",
         "ncaa_slug": "appalachian-st",
-        "score": null,
+        "score": 38,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "15:00",
       "date": "12/21/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "4TH",
       "home": {
         "name": "Middle Tenn.",
         "ncaa_slug": "middle-tenn",
-        "score": null,
+        "score": 7,
         "winner": false
       },
       "id": "6679720",
       "network": "",
-      "period": "",
+      "period": "4TH",
       "start_time_epoch": "1797868800",
       "start_time_et": "11:00 AM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -100,7 +100,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-21T12:50:50.005548+00:00",
+  "generated_at_utc": "2026-12-21T18:26:39.602063+00:00",
   "requested_weeks": [
     15,
     16,
