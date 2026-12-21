@@ -486,49 +486,49 @@
       "away": {
         "name": "App State",
         "ncaa_slug": "appalachian-st",
-        "score": 38,
-        "winner": false
+        "score": 45,
+        "winner": true
       },
-      "clock": "15:00",
+      "clock": "0:00",
       "date": "12/21/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "Middle Tenn.",
         "ncaa_slug": "middle-tenn",
-        "score": 7,
+        "score": 10,
         "winner": false
       },
       "id": "6679720",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1797868800",
       "start_time_et": "11:00 AM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Western Mich.",
         "ncaa_slug": "western-mich",
-        "score": null,
+        "score": 17,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "08:08",
       "date": "12/21/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "4TH",
       "home": {
         "name": "Texas St.",
         "ncaa_slug": "texas-st",
-        "score": null,
+        "score": 50,
         "winner": false
       },
       "id": "6679721",
       "network": "",
-      "period": "",
+      "period": "4TH",
       "start_time_epoch": "1797881400",
       "start_time_et": "2:30 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -915,7 +915,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-21T18:26:39.602063+00:00",
+  "generated_at_utc": "2026-12-21T22:27:14.955732+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"

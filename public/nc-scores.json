@@ -15,7 +15,7 @@
       "division": "d2",
       "final_message": "FINAL",
       "home": {
-        "name": "Ferris State",
+        "name": "Ferris St.",
         "ncaa_slug": "ferris-st",
         "score": 42,
         "winner": true
@@ -29,17 +29,17 @@
     },
     {
       "away": {
-        "name": "Appalachian State",
+        "name": "App State",
         "ncaa_slug": "appalachian-st",
         "score": 45,
-        "winner": false
+        "winner": true
       },
       "clock": "0:00",
       "date": "12/21/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
-        "name": "Middle Tennessee",
+        "name": "Middle Tenn.",
         "ncaa_slug": "middle-tenn",
         "score": 10,
         "winner": false
@@ -100,7 +100,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-21T18:26:39.602063+00:00",
+  "generated_at_utc": "2026-12-21T22:27:14.955732+00:00",
   "requested_weeks": [
     15,
     16,
