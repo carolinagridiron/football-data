@@ -5617,25 +5617,25 @@
       "away": {
         "name": "Delaware",
         "ncaa_slug": "delaware",
-        "score": null,
+        "score": 3,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "06:27",
       "date": "12/22/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "3RD",
       "home": {
         "name": "Miami (OH)",
         "ncaa_slug": "miami-oh",
-        "score": null,
+        "score": 7,
         "winner": false
       },
       "id": "6679722",
       "network": "",
-      "period": "",
+      "period": "3RD",
       "start_time_epoch": "1797964200",
       "start_time_et": "1:30 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -5998,7 +5998,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-22T12:33:30.020028+00:00",
+  "generated_at_utc": "2026-12-22T20:44:38.131093+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
