@@ -29,7 +29,7 @@
     },
     {
       "away": {
-        "name": "App State",
+        "name": "Appalachian State",
         "ncaa_slug": "appalachian-st",
         "score": 45,
         "winner": true
@@ -39,7 +39,7 @@
       "division": "fbs",
       "final_message": "FINAL",
       "home": {
-        "name": "Middle Tenn.",
+        "name": "Middle Tennessee.",
         "ncaa_slug": "middle-tenn",
         "score": 10,
         "winner": false
