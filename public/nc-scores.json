@@ -29,7 +29,7 @@
     },
     {
       "away": {
-        "name": "Appalachian State",
+        "name": "App State",
         "ncaa_slug": "appalachian-st",
         "score": 45,
         "winner": true
@@ -39,7 +39,7 @@
       "division": "fbs",
       "final_message": "FINAL",
       "home": {
-        "name": "Middle Tennessee",
+        "name": "Middle Tenn.",
         "ncaa_slug": "middle-tenn",
         "score": 10,
         "winner": false
@@ -100,7 +100,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-22T01:21:03.990370+00:00",
+  "generated_at_utc": "2026-12-22T03:25:30.023352+00:00",
   "requested_weeks": [
     15,
     16,
