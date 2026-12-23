@@ -5617,49 +5617,49 @@
       "away": {
         "name": "Delaware",
         "ncaa_slug": "delaware",
-        "score": 3,
-        "winner": false
-      },
-      "clock": "06:27",
-      "date": "12/22/2026",
-      "division": "fbs",
-      "final_message": "3RD",
-      "home": {
-        "name": "Miami (OH)",
-        "ncaa_slug": "miami-oh",
-        "score": 7,
-        "winner": false
-      },
-      "id": "6679722",
-      "network": "",
-      "period": "3RD",
-      "start_time_epoch": "1797964200",
-      "start_time_et": "1:30 PM ET",
-      "status": "live"
-    },
-    {
-      "away": {
-        "name": "Toledo",
-        "ncaa_slug": "toledo",
-        "score": null,
+        "score": 9,
         "winner": false
       },
       "clock": "0:00",
       "date": "12/22/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "FINAL",
+      "home": {
+        "name": "Miami (OH)",
+        "ncaa_slug": "miami-oh",
+        "score": 28,
+        "winner": true
+      },
+      "id": "6679722",
+      "network": "",
+      "period": "FINAL",
+      "start_time_epoch": "1797964200",
+      "start_time_et": "1:30 PM ET",
+      "status": "final"
+    },
+    {
+      "away": {
+        "name": "Toledo",
+        "ncaa_slug": "toledo",
+        "score": 13,
+        "winner": false
+      },
+      "clock": "15:00",
+      "date": "12/22/2026",
+      "division": "fbs",
+      "final_message": "4TH",
       "home": {
         "name": "Ga. Southern",
         "ncaa_slug": "ga-southern",
-        "score": null,
+        "score": 14,
         "winner": false
       },
       "id": "6679700",
       "network": "",
-      "period": "",
+      "period": "4TH",
       "start_time_epoch": "1797976800",
       "start_time_et": "5:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -5998,7 +5998,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-22T20:44:38.131093+00:00",
+  "generated_at_utc": "2026-12-23T00:46:40.299303+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
