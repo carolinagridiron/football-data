@@ -561,46 +561,46 @@
         "score": 13,
         "winner": false
       },
-      "clock": "15:00",
+      "clock": "0:00",
       "date": "12/22/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "Ga. Southern",
         "ncaa_slug": "ga-southern",
-        "score": 14,
-        "winner": false
+        "score": 21,
+        "winner": true
       },
       "id": "6679700",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1797976800",
       "start_time_et": "5:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Arizona St.",
         "ncaa_slug": "arizona-st",
-        "score": null,
+        "score": 23,
         "winner": false
       },
       "clock": "0:00",
       "date": "12/22/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "FINAL",
       "home": {
         "name": "Washington",
         "ncaa_slug": "washington",
-        "score": null,
-        "winner": false
+        "score": 41,
+        "winner": true
       },
       "id": "6679723",
       "network": "",
-      "period": "",
+      "period": "FINAL",
       "start_time_epoch": "1797989400",
       "start_time_et": "8:30 PM ET",
-      "status": "pre"
+      "status": "final"
     },
     {
       "away": {
@@ -915,7 +915,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-23T00:46:40.299303+00:00",
+  "generated_at_utc": "2026-12-23T06:35:44.735167+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
