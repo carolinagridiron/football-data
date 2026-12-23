@@ -606,25 +606,25 @@
       "away": {
         "name": "Louisiana",
         "ncaa_slug": "la-lafayette",
-        "score": null,
+        "score": 20,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "00:27",
       "date": "12/23/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "2ND",
       "home": {
         "name": "Jacksonville St.",
         "ncaa_slug": "jacksonville-st",
-        "score": null,
+        "score": 10,
         "winner": false
       },
       "id": "6679724",
       "network": "",
-      "period": "",
+      "period": "2ND",
       "start_time_epoch": "1798052400",
       "start_time_et": "2:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -915,7 +915,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-23T12:09:14.351176+00:00",
+  "generated_at_utc": "2026-12-23T20:30:03.655242+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
