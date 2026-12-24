@@ -5713,73 +5713,73 @@
       "away": {
         "name": "UTSA",
         "ncaa_slug": "utsa",
-        "score": 0,
+        "score": 7,
         "winner": false
       },
-      "clock": "06:30",
+      "clock": "0:00",
       "date": "12/23/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "FINAL",
       "home": {
         "name": "Air Force",
         "ncaa_slug": "air-force",
         "score": 31,
-        "winner": false
+        "winner": true
       },
       "id": "6679725",
       "network": "",
-      "period": "3RD",
+      "period": "FINAL",
       "start_time_epoch": "1798065000",
       "start_time_et": "5:30 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Stanford",
         "ncaa_slug": "stanford",
-        "score": null,
-        "winner": false
+        "score": 50,
+        "winner": true
       },
       "clock": "0:00",
       "date": "12/23/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "FINAL",
       "home": {
         "name": "Oregon St.",
         "ncaa_slug": "oregon-st",
-        "score": null,
+        "score": 35,
         "winner": false
       },
       "id": "6679693",
       "network": "",
-      "period": "",
+      "period": "FINAL",
       "start_time_epoch": "1798072200",
       "start_time_et": "7:30 PM ET",
-      "status": "pre"
+      "status": "final"
     },
     {
       "away": {
         "name": "Liberty",
         "ncaa_slug": "liberty",
-        "score": null,
+        "score": 20,
         "winner": false
       },
       "clock": "0:00",
       "date": "12/23/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "FINAL",
       "home": {
         "name": "New Mexico",
         "ncaa_slug": "new-mexico",
-        "score": null,
-        "winner": false
+        "score": 34,
+        "winner": true
       },
       "id": "6679726",
       "network": "",
-      "period": "",
+      "period": "FINAL",
       "start_time_epoch": "1798077600",
       "start_time_et": "9:00 PM ET",
-      "status": "pre"
+      "status": "final"
     },
     {
       "away": {
@@ -5998,7 +5998,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-24T00:40:47.290970+00:00",
+  "generated_at_utc": "2026-12-24T06:43:25.233032+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
