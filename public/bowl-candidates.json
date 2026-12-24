@@ -702,25 +702,25 @@
       "away": {
         "name": "Wyoming",
         "ncaa_slug": "wyoming",
-        "score": null,
+        "score": 17,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "08:07",
       "date": "12/24/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "2ND",
       "home": {
         "name": "Tulane",
         "ncaa_slug": "tulane",
-        "score": null,
+        "score": 7,
         "winner": false
       },
       "id": "6679727",
       "network": "",
-      "period": "",
+      "period": "2ND",
       "start_time_epoch": "1798140600",
       "start_time_et": "2:30 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -915,7 +915,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-24T12:18:00.834618+00:00",
+  "generated_at_utc": "2026-12-24T20:30:41.379109+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
