@@ -5809,25 +5809,25 @@
       "away": {
         "name": "San Diego St.",
         "ncaa_slug": "san-diego-st",
-        "score": 7,
+        "score": 25,
         "winner": false
       },
-      "clock": "02:59",
+      "clock": "0:00",
       "date": "12/24/2026",
       "division": "fbs",
-      "final_message": "1ST",
+      "final_message": "FINAL",
       "home": {
         "name": "UNLV",
         "ncaa_slug": "unlv",
-        "score": 7,
-        "winner": false
+        "score": 47,
+        "winner": true
       },
       "id": "6679728",
       "network": "",
-      "period": "1ST",
+      "period": "FINAL",
       "start_time_epoch": "1798156800",
       "start_time_et": "7:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
@@ -5998,7 +5998,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-25T00:35:42.576621+00:00",
+  "generated_at_utc": "2026-12-25T06:53:40.067930+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
