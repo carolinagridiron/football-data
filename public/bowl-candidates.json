@@ -702,49 +702,49 @@
       "away": {
         "name": "Wyoming",
         "ncaa_slug": "wyoming",
-        "score": 17,
-        "winner": false
+        "score": 34,
+        "winner": true
       },
-      "clock": "08:07",
+      "clock": "0:00",
       "date": "12/24/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "FINAL",
       "home": {
         "name": "Tulane",
         "ncaa_slug": "tulane",
-        "score": 7,
+        "score": 26,
         "winner": false
       },
       "id": "6679727",
       "network": "",
-      "period": "2ND",
+      "period": "FINAL",
       "start_time_epoch": "1798140600",
       "start_time_et": "2:30 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "San Diego St.",
         "ncaa_slug": "san-diego-st",
-        "score": null,
+        "score": 7,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "02:59",
       "date": "12/24/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "1ST",
       "home": {
         "name": "UNLV",
         "ncaa_slug": "unlv",
-        "score": null,
+        "score": 7,
         "winner": false
       },
       "id": "6679728",
       "network": "",
-      "period": "",
+      "period": "1ST",
       "start_time_epoch": "1798156800",
       "start_time_et": "7:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -915,7 +915,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-24T20:30:41.379109+00:00",
+  "generated_at_utc": "2026-12-25T00:35:42.576621+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
