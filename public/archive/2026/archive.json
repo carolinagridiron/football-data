@@ -1855,20 +1855,20 @@
       "status": "PARTIAL"
     },
     "6679730": {
-      "attempts": 1,
-      "last_attempt_utc": "2026-12-26T06:23:21.859722+00:00",
+      "attempts": 2,
+      "last_attempt_utc": "2026-12-26T11:34:59.625158+00:00",
       "last_error": null,
       "status": "NO_DATA"
     },
     "6679734": {
-      "attempts": 1,
-      "last_attempt_utc": "2026-12-26T06:23:22.277063+00:00",
+      "attempts": 2,
+      "last_attempt_utc": "2026-12-26T11:35:00.087580+00:00",
       "last_error": null,
       "status": "NO_DATA"
     },
     "6679735": {
-      "attempts": 1,
-      "last_attempt_utc": "2026-12-26T06:23:22.791637+00:00",
+      "attempts": 2,
+      "last_attempt_utc": "2026-12-26T11:35:00.569901+00:00",
       "last_error": null,
       "status": "NO_DATA"
     }
