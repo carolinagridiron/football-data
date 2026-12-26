@@ -918,25 +918,25 @@
       "away": {
         "name": "Virginia",
         "ncaa_slug": "virginia",
-        "score": null,
+        "score": 7,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "07:09",
       "date": "12/26/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "3RD",
       "home": {
         "name": "Northwestern",
         "ncaa_slug": "northwestern",
-        "score": null,
+        "score": 10,
         "winner": false
       },
       "id": "6679729",
       "network": "",
-      "period": "",
+      "period": "3RD",
       "start_time_epoch": "1798304400",
       "start_time_et": "12:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -1323,7 +1323,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-26T11:34:57.862905+00:00",
+  "generated_at_utc": "2026-12-26T19:20:14.716273+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
