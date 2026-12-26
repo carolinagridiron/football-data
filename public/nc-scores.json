@@ -1,31 +1,31 @@
 {
-  "all_games_count": 46,
+  "all_games_count": 51,
   "errors": [],
-  "game_count": 4,
+  "game_count": 5,
   "games": [
     {
       "away": {
-        "name": "UNC Pembroke",
-        "ncaa_slug": "unc-pembroke",
-        "score": 10,
+        "name": "Texas",
+        "ncaa_slug": "texas",
+        "score": null,
         "winner": false
       },
       "clock": "0:00",
-      "date": "12/12/2026",
-      "division": "d2",
-      "final_message": "FINAL",
+      "date": "01/01/2027",
+      "division": "fbs",
+      "final_message": "",
       "home": {
-        "name": "Ferris St.",
-        "ncaa_slug": "ferris-st",
-        "score": 42,
-        "winner": true
+        "name": "Wake Forest",
+        "ncaa_slug": "wake-forest",
+        "score": null,
+        "winner": false
       },
-      "id": "6661134",
-      "network": "ESPN+",
-      "period": "FINAL",
-      "start_time_epoch": "1797094800",
-      "start_time_et": "12:00 PM ET",
-      "status": "final"
+      "id": "6677596",
+      "network": "ESPN",
+      "period": "",
+      "start_time_epoch": "1798851600",
+      "start_time_et": "8:00 PM ET",
+      "status": "pre"
     },
     {
       "away": {
@@ -98,29 +98,53 @@
       "start_time_epoch": "1798495200",
       "start_time_et": "5:00 PM ET",
       "status": "pre"
+    },
+    {
+      "away": {
+        "name": "East Carolina",
+        "ncaa_slug": "east-carolina",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/29/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "South Carolina",
+        "ncaa_slug": "south-carolina",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679735",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798570800",
+      "start_time_et": "2:00 PM ET",
+      "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-26T00:27:08.416526+00:00",
+  "generated_at_utc": "2026-12-26T06:23:20.111550+00:00",
   "requested_weeks": [
-    15,
     16,
-    17
+    17,
+    18
   ],
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)",
   "successful_endpoints": [
-    "fbs/15",
     "fbs/16",
     "fbs/17",
-    "fcs/15",
+    "fbs/18",
     "fcs/16",
     "fcs/17",
-    "d2/15",
+    "fcs/18",
     "d2/16",
     "d2/17",
-    "d3/15",
+    "d2/18",
     "d3/16",
-    "d3/17"
+    "d3/17",
+    "d3/18"
   ]
 }
