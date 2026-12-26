@@ -1853,6 +1853,24 @@
       "last_attempt_utc": "2026-12-05T20:35:01.262528+00:00",
       "last_error": null,
       "status": "PARTIAL"
+    },
+    "6679730": {
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-26T06:23:21.859722+00:00",
+      "last_error": null,
+      "status": "NO_DATA"
+    },
+    "6679734": {
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-26T06:23:22.277063+00:00",
+      "last_error": null,
+      "status": "NO_DATA"
+    },
+    "6679735": {
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-26T06:23:22.791637+00:00",
+      "last_error": null,
+      "status": "NO_DATA"
     }
   },
   "details": {
@@ -14318,6 +14336,60 @@
         "stadium": null,
         "state": null
       }
+    },
+    "6679730": {
+      "id": "6679730",
+      "ncaa_away": {
+        "id": "2163",
+        "name": "Illinois",
+        "slug": "illinois"
+      },
+      "ncaa_home": {
+        "id": "905",
+        "name": "North Carolina",
+        "slug": "north-carolina"
+      },
+      "venue": {
+        "city": null,
+        "stadium": null,
+        "state": null
+      }
+    },
+    "6679734": {
+      "id": "6679734",
+      "ncaa_away": {
+        "id": "40",
+        "name": "Duke",
+        "slug": "duke"
+      },
+      "ncaa_home": {
+        "id": "2526",
+        "name": "Arizona",
+        "slug": "arizona"
+      },
+      "venue": {
+        "city": null,
+        "stadium": null,
+        "state": null
+      }
+    },
+    "6679735": {
+      "id": "6679735",
+      "ncaa_away": {
+        "id": "1467",
+        "name": "East Carolina",
+        "slug": "east-carolina"
+      },
+      "ncaa_home": {
+        "id": "1327",
+        "name": "South Carolina",
+        "slug": "south-carolina"
+      },
+      "venue": {
+        "city": null,
+        "stadium": null,
+        "state": null
+      }
     }
   },
   "games": {
@@ -21713,6 +21785,30 @@
       "start_time_et": "6:00 PM ET",
       "status": "final"
     },
+    "6677596": {
+      "away": {
+        "name": "Texas",
+        "ncaa_slug": "texas",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "01/01/2027",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Wake Forest",
+        "ncaa_slug": "wake-forest",
+        "score": null,
+        "winner": false
+      },
+      "id": "6677596",
+      "network": "ESPN",
+      "period": "",
+      "start_time_epoch": "1798851600",
+      "start_time_et": "8:00 PM ET",
+      "status": "pre"
+    },
     "6679555": {
       "away": {
         "name": "Wake Forest",
@@ -21741,24 +21837,96 @@
       "away": {
         "name": "App State",
         "ncaa_slug": "appalachian-st",
-        "score": null,
-        "winner": false
+        "score": 45,
+        "winner": true
       },
       "clock": "0:00",
       "date": "12/21/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "FINAL",
       "home": {
         "name": "Middle Tenn.",
         "ncaa_slug": "middle-tenn",
-        "score": null,
+        "score": 10,
         "winner": false
       },
       "id": "6679720",
       "network": "",
-      "period": "",
+      "period": "FINAL",
       "start_time_epoch": "1797868800",
       "start_time_et": "11:00 AM ET",
+      "status": "final"
+    },
+    "6679730": {
+      "away": {
+        "name": "Illinois",
+        "ncaa_slug": "illinois",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/26/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "North Carolina",
+        "ncaa_slug": "north-carolina",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679730",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798317000",
+      "start_time_et": "3:30 PM ET",
+      "status": "pre"
+    },
+    "6679734": {
+      "away": {
+        "name": "Duke",
+        "ncaa_slug": "duke",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/28/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "Arizona",
+        "ncaa_slug": "arizona",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679734",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798495200",
+      "start_time_et": "5:00 PM ET",
+      "status": "pre"
+    },
+    "6679735": {
+      "away": {
+        "name": "East Carolina",
+        "ncaa_slug": "east-carolina",
+        "score": null,
+        "winner": false
+      },
+      "clock": "0:00",
+      "date": "12/29/2026",
+      "division": "fbs",
+      "final_message": "",
+      "home": {
+        "name": "South Carolina",
+        "ncaa_slug": "south-carolina",
+        "score": null,
+        "winner": false
+      },
+      "id": "6679735",
+      "network": "",
+      "period": "",
+      "start_time_epoch": "1798570800",
+      "start_time_et": "2:00 PM ET",
       "status": "pre"
     }
   },
