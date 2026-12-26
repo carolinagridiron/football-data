@@ -1855,20 +1855,20 @@
       "status": "PARTIAL"
     },
     "6679730": {
-      "attempts": 3,
-      "last_attempt_utc": "2026-12-26T19:20:16.596000+00:00",
+      "attempts": 4,
+      "last_attempt_utc": "2026-12-26T22:51:52.723518+00:00",
       "last_error": null,
-      "status": "NO_DATA"
+      "status": "PARTIAL"
     },
     "6679734": {
-      "attempts": 3,
-      "last_attempt_utc": "2026-12-26T19:20:16.953999+00:00",
+      "attempts": 4,
+      "last_attempt_utc": "2026-12-26T22:51:53.407409+00:00",
       "last_error": null,
       "status": "NO_DATA"
     },
     "6679735": {
-      "attempts": 3,
-      "last_attempt_utc": "2026-12-26T19:20:17.512966+00:00",
+      "attempts": 4,
+      "last_attempt_utc": "2026-12-26T22:51:53.787581+00:00",
       "last_error": null,
       "status": "NO_DATA"
     }
@@ -14349,6 +14349,28 @@
         "name": "North Carolina",
         "slug": "north-carolina"
       },
+      "period_scores": [
+        {
+          "away": "7",
+          "home": "7",
+          "period": "1"
+        },
+        {
+          "away": "7",
+          "home": "0",
+          "period": "2"
+        },
+        {
+          "away": "13",
+          "home": "0",
+          "period": "3"
+        },
+        {
+          "away": "0",
+          "home": "0",
+          "period": "4"
+        }
+      ],
       "venue": {
         "city": null,
         "stadium": null,
@@ -21861,25 +21883,25 @@
       "away": {
         "name": "Illinois",
         "ncaa_slug": "illinois",
-        "score": null,
+        "score": 27,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "01:32",
       "date": "12/26/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "3RD",
       "home": {
         "name": "North Carolina",
         "ncaa_slug": "north-carolina",
-        "score": null,
+        "score": 7,
         "winner": false
       },
       "id": "6679730",
       "network": "",
-      "period": "",
+      "period": "3RD",
       "start_time_epoch": "1798317000",
       "start_time_et": "3:30 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     "6679734": {
       "away": {
