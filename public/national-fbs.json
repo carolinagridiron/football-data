@@ -6100,22 +6100,22 @@
         "score": 3,
         "winner": false
       },
-      "clock": "00:39",
+      "clock": "0:00",
       "date": "12/26/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "FINAL",
       "home": {
         "name": "UCF",
         "ncaa_slug": "ucf",
-        "score": 10,
-        "winner": false
+        "score": 24,
+        "winner": true
       },
       "id": "6679732",
       "network": "",
-      "period": "2ND",
+      "period": "FINAL",
       "start_time_epoch": "1798331400",
       "start_time_et": "7:30 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
@@ -6406,7 +6406,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-27T02:00:09.634235+00:00",
+  "generated_at_utc": "2026-12-27T08:31:19.636676+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
