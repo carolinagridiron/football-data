@@ -1861,14 +1861,14 @@
       "status": "PARTIAL"
     },
     "6679734": {
-      "attempts": 4,
-      "last_attempt_utc": "2026-12-26T22:51:53.407409+00:00",
+      "attempts": 5,
+      "last_attempt_utc": "2026-12-27T02:00:11.690958+00:00",
       "last_error": null,
       "status": "NO_DATA"
     },
     "6679735": {
-      "attempts": 4,
-      "last_attempt_utc": "2026-12-26T22:51:53.787581+00:00",
+      "attempts": 5,
+      "last_attempt_utc": "2026-12-27T02:00:12.197522+00:00",
       "last_error": null,
       "status": "NO_DATA"
     }
@@ -21883,25 +21883,25 @@
       "away": {
         "name": "Illinois",
         "ncaa_slug": "illinois",
-        "score": 27,
-        "winner": false
+        "score": 35,
+        "winner": true
       },
-      "clock": "01:32",
+      "clock": "0:00",
       "date": "12/26/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "FINAL",
       "home": {
         "name": "North Carolina",
         "ncaa_slug": "north-carolina",
-        "score": 7,
+        "score": 14,
         "winner": false
       },
       "id": "6679730",
       "network": "",
-      "period": "3RD",
+      "period": "FINAL",
       "start_time_epoch": "1798317000",
       "start_time_et": "3:30 PM ET",
-      "status": "live"
+      "status": "final"
     },
     "6679734": {
       "away": {
