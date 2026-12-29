@@ -1849,8 +1849,8 @@
       "status": "PARTIAL"
     },
     "6677596": {
-      "attempts": 2,
-      "last_attempt_utc": "2026-12-29T13:26:59.408315+00:00",
+      "attempts": 3,
+      "last_attempt_utc": "2026-12-29T21:46:24.593076+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -1873,10 +1873,10 @@
       "status": "PARTIAL"
     },
     "6679735": {
-      "attempts": 15,
-      "last_attempt_utc": "2026-12-29T13:26:59.923031+00:00",
+      "attempts": 16,
+      "last_attempt_utc": "2026-12-29T21:46:24.715110+00:00",
       "last_error": null,
-      "status": "NO_DATA"
+      "status": "PARTIAL"
     }
   },
   "details": {
@@ -14453,6 +14453,28 @@
         "name": "South Carolina",
         "slug": "south-carolina"
       },
+      "period_scores": [
+        {
+          "away": "21",
+          "home": "7",
+          "period": "1"
+        },
+        {
+          "away": "3",
+          "home": "14",
+          "period": "2"
+        },
+        {
+          "away": "3",
+          "home": "0",
+          "period": "3"
+        },
+        {
+          "away": "0",
+          "home": "0",
+          "period": "4"
+        }
+      ],
       "venue": {
         "city": null,
         "stadium": null,
@@ -21977,25 +21999,25 @@
       "away": {
         "name": "East Carolina",
         "ncaa_slug": "east-carolina",
-        "score": null,
+        "score": 27,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "04:38",
       "date": "12/29/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "3RD",
       "home": {
         "name": "South Carolina",
         "ncaa_slug": "south-carolina",
-        "score": null,
+        "score": 21,
         "winner": false
       },
       "id": "6679735",
       "network": "",
-      "period": "",
+      "period": "3RD",
       "start_time_epoch": "1798570800",
       "start_time_et": "2:00 PM ET",
-      "status": "pre"
+      "status": "live"
     }
   },
   "schema_version": 1,
