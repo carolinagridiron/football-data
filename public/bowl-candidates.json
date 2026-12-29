@@ -1062,25 +1062,25 @@
       "away": {
         "name": "Duke",
         "ncaa_slug": "duke",
-        "score": 0,
+        "score": 14,
         "winner": false
       },
-      "clock": "12:27",
+      "clock": "0:00",
       "date": "12/28/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "FINAL",
       "home": {
         "name": "Arizona",
         "ncaa_slug": "arizona",
-        "score": 3,
-        "winner": false
+        "score": 24,
+        "winner": true
       },
       "id": "6679734",
       "network": "",
-      "period": "3RD",
+      "period": "FINAL",
       "start_time_epoch": "1798495200",
       "start_time_et": "5:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
@@ -1323,7 +1323,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-29T00:07:54.373912+00:00",
+  "generated_at_utc": "2026-12-29T06:59:10.355190+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
