@@ -1848,6 +1848,12 @@
       "last_error": null,
       "status": "PARTIAL"
     },
+    "6677596": {
+      "attempts": 1,
+      "last_attempt_utc": "2026-12-29T06:59:12.192004+00:00",
+      "last_error": null,
+      "status": "PARTIAL"
+    },
     "6679555": {
       "attempts": 53,
       "last_attempt_utc": "2026-12-05T20:35:01.262528+00:00",
@@ -1867,8 +1873,8 @@
       "status": "PARTIAL"
     },
     "6679735": {
-      "attempts": 13,
-      "last_attempt_utc": "2026-12-29T00:07:56.638992+00:00",
+      "attempts": 14,
+      "last_attempt_utc": "2026-12-29T06:59:12.617388+00:00",
       "last_error": null,
       "status": "NO_DATA"
     }
@@ -14297,6 +14303,24 @@
         "state": null
       }
     },
+    "6677596": {
+      "id": "6677596",
+      "ncaa_away": {
+        "id": "2673",
+        "name": "Texas",
+        "slug": "texas"
+      },
+      "ncaa_home": {
+        "id": "2358",
+        "name": "Wake Forest",
+        "slug": "wake-forest"
+      },
+      "venue": {
+        "city": "Pasadena",
+        "stadium": "The Rose Bowl",
+        "state": "CA"
+      }
+    },
     "6679555": {
       "id": "6679555",
       "ncaa_away": {
@@ -21929,25 +21953,25 @@
       "away": {
         "name": "Duke",
         "ncaa_slug": "duke",
-        "score": 0,
+        "score": 14,
         "winner": false
       },
-      "clock": "12:27",
+      "clock": "0:00",
       "date": "12/28/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "FINAL",
       "home": {
         "name": "Arizona",
         "ncaa_slug": "arizona",
-        "score": 3,
-        "winner": false
+        "score": 24,
+        "winner": true
       },
       "id": "6679734",
       "network": "",
-      "period": "3RD",
+      "period": "FINAL",
       "start_time_epoch": "1798495200",
       "start_time_et": "5:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     "6679735": {
       "away": {
