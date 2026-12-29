@@ -1086,25 +1086,25 @@
       "away": {
         "name": "East Carolina",
         "ncaa_slug": "east-carolina",
-        "score": null,
+        "score": 27,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "04:38",
       "date": "12/29/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "3RD",
       "home": {
         "name": "South Carolina",
         "ncaa_slug": "south-carolina",
-        "score": null,
+        "score": 21,
         "winner": false
       },
       "id": "6679735",
       "network": "",
-      "period": "",
+      "period": "3RD",
       "start_time_epoch": "1798570800",
       "start_time_et": "2:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -1323,7 +1323,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-29T13:26:57.361575+00:00",
+  "generated_at_utc": "2026-12-29T21:46:22.474482+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
