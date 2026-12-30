@@ -1158,49 +1158,49 @@
       "away": {
         "name": "Louisville",
         "ncaa_slug": "louisville",
-        "score": null,
+        "score": 17,
         "winner": false
       },
       "clock": "0:00",
       "date": "12/30/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "FINAL",
       "home": {
         "name": "Auburn",
         "ncaa_slug": "auburn",
-        "score": null,
-        "winner": false
+        "score": 61,
+        "winner": true
       },
       "id": "6679737",
       "network": "",
-      "period": "",
+      "period": "FINAL",
       "start_time_epoch": "1798648200",
       "start_time_et": "11:30 AM ET",
-      "status": "pre"
+      "status": "final"
     },
     {
       "away": {
         "name": "Penn St.",
         "ncaa_slug": "penn-st",
-        "score": null,
+        "score": 14,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "07:09",
       "date": "12/30/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "2ND",
       "home": {
         "name": "Kentucky",
         "ncaa_slug": "kentucky",
-        "score": null,
+        "score": 10,
         "winner": false
       },
       "id": "6679695",
       "network": "",
-      "period": "",
+      "period": "2ND",
       "start_time_epoch": "1798660800",
       "start_time_et": "3:00 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -1323,7 +1323,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-30T12:43:21.243938+00:00",
+  "generated_at_utc": "2026-12-30T21:09:25.571166+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
