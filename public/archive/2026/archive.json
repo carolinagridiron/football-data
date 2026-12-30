@@ -1849,8 +1849,8 @@
       "status": "PARTIAL"
     },
     "6677596": {
-      "attempts": 3,
-      "last_attempt_utc": "2026-12-29T21:46:24.593076+00:00",
+      "attempts": 4,
+      "last_attempt_utc": "2026-12-30T02:16:40.423433+00:00",
       "last_error": null,
       "status": "PARTIAL"
     },
@@ -22002,22 +22002,22 @@
         "score": 27,
         "winner": false
       },
-      "clock": "04:38",
+      "clock": "0:00",
       "date": "12/29/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "FINAL",
       "home": {
         "name": "South Carolina",
         "ncaa_slug": "south-carolina",
-        "score": 21,
-        "winner": false
+        "score": 35,
+        "winner": true
       },
       "id": "6679735",
       "network": "",
-      "period": "3RD",
+      "period": "FINAL",
       "start_time_epoch": "1798570800",
       "start_time_et": "2:00 PM ET",
-      "status": "live"
+      "status": "final"
     }
   },
   "schema_version": 1,
