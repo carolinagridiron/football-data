@@ -6194,12 +6194,12 @@
         "name": "Oklahoma St.",
         "ncaa_slug": "oklahoma-st",
         "score": 44,
-        "winner": false
+        "winner": true
       },
-      "clock": "01:10",
+      "clock": "0:00",
       "date": "12/29/2026",
       "division": "fbs",
-      "final_message": "4TH",
+      "final_message": "FINAL",
       "home": {
         "name": "Clemson",
         "ncaa_slug": "clemson",
@@ -6208,34 +6208,34 @@
       },
       "id": "6679691",
       "network": "",
-      "period": "4TH",
+      "period": "FINAL",
       "start_time_epoch": "1798583400",
       "start_time_et": "5:30 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Houston",
         "ncaa_slug": "houston",
-        "score": 0,
+        "score": 16,
         "winner": false
       },
-      "clock": "10:29",
+      "clock": "0:00",
       "date": "12/29/2026",
       "division": "fbs",
-      "final_message": "1ST",
+      "final_message": "FINAL",
       "home": {
         "name": "Oregon",
         "ncaa_slug": "oregon",
-        "score": 0,
-        "winner": false
+        "score": 38,
+        "winner": true
       },
       "id": "6679736",
       "network": "",
-      "period": "1ST",
+      "period": "FINAL",
       "start_time_epoch": "1798596000",
       "start_time_et": "9:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
@@ -6406,7 +6406,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-30T02:16:38.137935+00:00",
+  "generated_at_utc": "2026-12-30T09:22:56.404838+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
