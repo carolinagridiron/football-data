@@ -6265,49 +6265,49 @@
       "away": {
         "name": "Penn St.",
         "ncaa_slug": "penn-st",
-        "score": 14,
-        "winner": false
+        "score": 27,
+        "winner": true
       },
-      "clock": "07:09",
+      "clock": "0:00",
       "date": "12/30/2026",
       "division": "fbs",
-      "final_message": "2ND",
+      "final_message": "FINAL",
       "home": {
         "name": "Kentucky",
         "ncaa_slug": "kentucky",
-        "score": 10,
+        "score": 20,
         "winner": false
       },
       "id": "6679695",
       "network": "",
-      "period": "2ND",
+      "period": "FINAL",
       "start_time_epoch": "1798660800",
       "start_time_et": "3:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Miami (FL)",
         "ncaa_slug": "miami-fl",
-        "score": null,
+        "score": 7,
         "winner": false
       },
-      "clock": "0:00",
+      "clock": "07:35",
       "date": "12/30/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "2ND",
       "home": {
         "name": "Utah",
         "ncaa_slug": "utah",
-        "score": null,
+        "score": 7,
         "winner": false
       },
       "id": "6677599",
       "network": "TNT",
-      "period": "",
+      "period": "2ND",
       "start_time_epoch": "1798677000",
       "start_time_et": "7:30 PM ET",
-      "status": "pre"
+      "status": "live"
     },
     {
       "away": {
@@ -6406,7 +6406,7 @@
       "status": "pre"
     }
   ],
-  "generated_at_utc": "2026-12-30T21:09:25.571166+00:00",
+  "generated_at_utc": "2026-12-31T01:41:44.287402+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
