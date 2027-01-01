@@ -6340,73 +6340,73 @@
         "score": 0,
         "winner": false
       },
-      "clock": "11:35",
+      "clock": "0:00",
       "date": "12/31/2026",
       "division": "fbs",
-      "final_message": "3RD",
+      "final_message": "FINAL",
       "home": {
         "name": "UCLA",
         "ncaa_slug": "ucla",
-        "score": 23,
-        "winner": false
+        "score": 30,
+        "winner": true
       },
       "id": "6679738",
       "network": "",
-      "period": "3RD",
+      "period": "FINAL",
       "start_time_epoch": "1798743600",
       "start_time_et": "2:00 PM ET",
-      "status": "live"
+      "status": "final"
     },
     {
       "away": {
         "name": "Southern California",
         "ncaa_slug": "southern-california",
-        "score": 7,
-        "winner": false
-      },
-      "clock": "04:37",
-      "date": "12/31/2026",
-      "division": "fbs",
-      "final_message": "1ST",
-      "home": {
-        "name": "Ole Miss",
-        "ncaa_slug": "ole-miss",
-        "score": 0,
-        "winner": false
-      },
-      "id": "6679692",
-      "network": "",
-      "period": "1ST",
-      "start_time_epoch": "1798749900",
-      "start_time_et": "3:45 PM ET",
-      "status": "live"
-    },
-    {
-      "away": {
-        "name": "Baylor",
-        "ncaa_slug": "baylor",
-        "score": null,
+        "score": 24,
         "winner": false
       },
       "clock": "0:00",
       "date": "12/31/2026",
       "division": "fbs",
-      "final_message": "",
+      "final_message": "FINAL",
+      "home": {
+        "name": "Ole Miss",
+        "ncaa_slug": "ole-miss",
+        "score": 35,
+        "winner": true
+      },
+      "id": "6679692",
+      "network": "",
+      "period": "FINAL",
+      "start_time_epoch": "1798749900",
+      "start_time_et": "3:45 PM ET",
+      "status": "final"
+    },
+    {
+      "away": {
+        "name": "Baylor",
+        "ncaa_slug": "baylor",
+        "score": 0,
+        "winner": false
+      },
+      "clock": "01:12",
+      "date": "12/31/2026",
+      "division": "fbs",
+      "final_message": "2ND",
       "home": {
         "name": "Missouri",
         "ncaa_slug": "missouri",
-        "score": null,
+        "score": 21,
         "winner": false
       },
       "id": "6679739",
       "network": "",
-      "period": "",
+      "period": "2ND",
       "start_time_epoch": "1798763400",
       "start_time_et": "7:30 PM ET",
-      "status": "pre"
+      "status": "live"
     }
   ],
-  "generated_at_utc": "2026-12-31T21:16:12.262247+00:00",
+  "generated_at_utc": "2027-01-01T01:55:30.626582+00:00",
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)"
