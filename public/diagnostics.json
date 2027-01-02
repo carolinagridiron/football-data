@@ -1,15 +1,16 @@
 {
   "configured_school_count": 32,
   "errors": [],
-  "games_collected": 5,
-  "generated_at_utc": "2027-01-02T02:12:25.379084+00:00",
+  "games_collected": 4,
+  "generated_at_utc": "2027-01-02T09:03:47.513901+00:00",
   "note": "Not seen does not imply missing coverage: a school may have no game in the requested weeks.",
   "requested_weeks": [
-    16,
     17,
-    18
+    18,
+    19
   ],
   "schools_not_seen_in_requested_weeks": [
+    "appalachian-st",
     "barton",
     "brevard",
     "campbell",
@@ -39,7 +40,6 @@
     "winston-salem"
   ],
   "schools_seen_in_requested_weeks": [
-    "appalachian-st",
     "duke",
     "east-carolina",
     "north-carolina",
@@ -47,17 +47,17 @@
   ],
   "season": 2026,
   "successful_endpoints": [
-    "fbs/16",
     "fbs/17",
     "fbs/18",
-    "fcs/16",
+    "fbs/19",
     "fcs/17",
     "fcs/18",
-    "d2/16",
+    "fcs/19",
     "d2/17",
     "d2/18",
-    "d3/16",
+    "d2/19",
     "d3/17",
-    "d3/18"
+    "d3/18",
+    "d3/19"
   ]
 }

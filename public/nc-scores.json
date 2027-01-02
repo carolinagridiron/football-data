@@ -1,7 +1,7 @@
 {
-  "all_games_count": 51,
+  "all_games_count": 35,
   "errors": [],
-  "game_count": 5,
+  "game_count": 4,
   "games": [
     {
       "away": {
@@ -26,30 +26,6 @@
       "start_time_epoch": "1798923600",
       "start_time_et": "4:00 PM ET",
       "status": "pre"
-    },
-    {
-      "away": {
-        "name": "App State",
-        "ncaa_slug": "appalachian-st",
-        "score": 45,
-        "winner": true
-      },
-      "clock": "0:00",
-      "date": "12/21/2026",
-      "division": "fbs",
-      "final_message": "FINAL",
-      "home": {
-        "name": "Middle Tenn.",
-        "ncaa_slug": "middle-tenn",
-        "score": 10,
-        "winner": false
-      },
-      "id": "6679720",
-      "network": "",
-      "period": "FINAL",
-      "start_time_epoch": "1797868800",
-      "start_time_et": "11:00 AM ET",
-      "status": "final"
     },
     {
       "away": {
@@ -124,27 +100,27 @@
       "status": "final"
     }
   ],
-  "generated_at_utc": "2027-01-02T02:12:25.379084+00:00",
+  "generated_at_utc": "2027-01-02T09:03:47.513901+00:00",
   "requested_weeks": [
-    16,
     17,
-    18
+    18,
+    19
   ],
   "schema_version": 1,
   "season": 2026,
   "source": "Unofficial NCAA API (henrygd/ncaa-api)",
   "successful_endpoints": [
-    "fbs/16",
     "fbs/17",
     "fbs/18",
-    "fcs/16",
+    "fbs/19",
     "fcs/17",
     "fcs/18",
-    "d2/16",
+    "fcs/19",
     "d2/17",
     "d2/18",
-    "d3/16",
+    "d2/19",
     "d3/17",
-    "d3/18"
+    "d3/18",
+    "d3/19"
   ]
 }
